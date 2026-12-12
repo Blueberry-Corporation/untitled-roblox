@@ -1,0 +1,4349 @@
+local SodiumWareiOS = Instance.new("ScreenGui")
+local Menu = Instance.new("Frame")
+local Header = Instance.new("Frame")
+local bar = Instance.new("Frame")
+local UIGradient = Instance.new("UIGradient")
+local UICorner = Instance.new("UICorner")
+local CTCzone = Instance.new("ImageButton")
+local SodiumWare = Instance.new("TextLabel")
+local AWlogo = Instance.new("ImageLabel")
+local versionBG = Instance.new("Frame")
+local V002 = Instance.new("TextLabel")
+local UIGradient_2 = Instance.new("UIGradient")
+local UICorner_2 = Instance.new("UICorner")
+local ios = Instance.new("TextLabel")
+local UIGradient_3 = Instance.new("UIGradient")
+local UICorner_3 = Instance.new("UICorner")
+local HOME_ICON = Instance.new("ImageButton")
+local EXECUTOR_ICON = Instance.new("ImageButton")
+local CLOUD_SCRIPTS_ICON = Instance.new("ImageButton")
+local HTabHolder = Instance.new("Frame")
+local Section1 = Instance.new("Frame")
+local PlayerDisplayName = Instance.new("TextLabel")
+local UIGradient_4 = Instance.new("UIGradient")
+local KeyTime = Instance.new("TextLabel")
+local UIGradient_5 = Instance.new("UIGradient")
+local PlayerUsername = Instance.new("TextLabel")
+local UIGradient_6 = Instance.new("UIGradient")
+local PlanInfo = Instance.new("Frame")
+local PlanTypeLabel = Instance.new("TextLabel")
+local UIGradient_7 = Instance.new("UIGradient")
+local UICorner_4 = Instance.new("UICorner")
+local PREMIUM_BADGE_ICON = Instance.new("ImageButton")
+local separator = Instance.new("Frame")
+local UIGradient_8 = Instance.new("UIGradient")
+local KeyStatus = Instance.new("TextLabel")
+local expirationLabel = Instance.new("TextLabel")
+local keyStatusInfoLabel = Instance.new("TextLabel")
+local UIGradient_9 = Instance.new("UIGradient")
+local retoreKey = Instance.new("Frame")
+local restoreKeyLabel = Instance.new("TextLabel")
+local timeIcon = Instance.new("ImageLabel")
+local UIGradient_10 = Instance.new("UIGradient")
+local UICorner_5 = Instance.new("UICorner")
+local key = Instance.new("ImageLabel")
+local builtinScriptsHolder = Instance.new("Frame")
+local builtinImage = Instance.new("ImageLabel")
+local UICorner_6 = Instance.new("UICorner")
+local builtinFrame = Instance.new("Frame")
+local builtinTitle = Instance.new("TextLabel")
+local builtinInfo = Instance.new("TextLabel")
+local UIGradient_11 = Instance.new("UIGradient")
+local UICorner_7 = Instance.new("UICorner")
+local builtinRun = Instance.new("TextButton")
+local RunIcon = Instance.new("ImageLabel")
+local RunLabel = Instance.new("TextLabel")
+local UICorner_8 = Instance.new("UICorner")
+local hwidLabel = Instance.new("TextButton")
+local UICorner_9 = Instance.new("UICorner")
+local KEYdecFrame = Instance.new("ImageLabel")
+local _100 = Instance.new("TextLabel")
+local UICorner_10 = Instance.new("UICorner")
+local Frame6 = Instance.new("ImageLabel")
+local Glow = Instance.new("ImageLabel")
+local Featured = Instance.new("Frame")
+local Advertisement = Instance.new("TextLabel")
+local separator3 = Instance.new("Frame")
+local UIGradient_12 = Instance.new("UIGradient")
+local discordFrame = Instance.new("Frame")
+local discordLogo = Instance.new("ImageLabel")
+local discordLink = Instance.new("TextLabel")
+local UIGradient_13 = Instance.new("UIGradient")
+local UICorner_11 = Instance.new("UICorner")
+local UICorner_12 = Instance.new("UICorner")
+local Section2 = Instance.new("Frame")
+local devsInfo = Instance.new("TextLabel")
+local separator_2 = Instance.new("Frame")
+local UIGradient_14 = Instance.new("UIGradient")
+local devslisting = Instance.new("ScrollingFrame")
+local EXC = Instance.new("Frame")
+local exc = Instance.new("ImageLabel")
+local UIStroke = Instance.new("UIStroke")
+local UICorner_13 = Instance.new("UICorner")
+local UDException = Instance.new("TextLabel")
+local Frame32 = Instance.new("Frame")
+local FOUNDER = Instance.new("TextLabel")
+local UIGradient_15 = Instance.new("UIGradient")
+local UICorner_14 = Instance.new("UICorner")
+local UIGradient_16 = Instance.new("UIGradient")
+local UICorner_15 = Instance.new("UICorner")
+local TABLE = Instance.new("Frame")
+local tablePFP = Instance.new("ImageLabel")
+local UIStroke_2 = Instance.new("UIStroke")
+local UICorner_16 = Instance.new("UICorner")
+local TableUD = Instance.new("TextLabel")
+local Frame32_2 = Instance.new("Frame")
+local LIBRARYDEVELOPER = Instance.new("TextLabel")
+local UIGradient_17 = Instance.new("UIGradient")
+local UICorner_17 = Instance.new("UICorner")
+local UIGradient_18 = Instance.new("UIGradient")
+local UICorner_18 = Instance.new("UICorner")
+local MODZZ = Instance.new("Frame")
+local takemodzzPFP = Instance.new("ImageLabel")
+local UIStroke_3 = Instance.new("UIStroke")
+local UICorner_19 = Instance.new("UICorner")
+local TakeModzz = Instance.new("TextLabel")
+local Frame32_3 = Instance.new("Frame")
+local UIGradient_19 = Instance.new("UIGradient")
+local UICorner_20 = Instance.new("UICorner")
+local UIDEVELOPER = Instance.new("TextLabel")
+local UIGradient_20 = Instance.new("UIGradient")
+local UICorner_21 = Instance.new("UICorner")
+local LOGAN = Instance.new("Frame")
+local loganPFP = Instance.new("ImageLabel")
+local UIStroke_4 = Instance.new("UIStroke")
+local UICorner_22 = Instance.new("UICorner")
+local Logan = Instance.new("TextLabel")
+local Frame32_4 = Instance.new("Frame")
+local APIDEVELOPER = Instance.new("TextLabel")
+local UIGradient_21 = Instance.new("UIGradient")
+local UICorner_23 = Instance.new("UICorner")
+local UIGradient_22 = Instance.new("UIGradient")
+local UICorner_24 = Instance.new("UICorner")
+local UICorner_25 = Instance.new("UICorner")
+local ETabHolder = Instance.new("Frame")
+local cmdBarFrame = Instance.new("Frame")
+local cmdBarStroke = Instance.new("UIStroke")
+local cmdBarCorner = Instance.new("UICorner")
+local cmdBox = Instance.new("TextBox")
+local runBtn = Instance.new("TextButton")
+local runLabel = Instance.new("TextLabel")
+local runGradient = Instance.new("UIGradient")
+local runCorner = Instance.new("UICorner")
+local statusLabel = Instance.new("TextLabel")
+local cmdList = Instance.new("ScrollingFrame")
+local cmdListStroke = Instance.new("UIStroke")
+local cmdListCorner = Instance.new("UICorner")
+local cmdListLayout = Instance.new("UIListLayout")
+local cmdListPadding = Instance.new("UIPadding")
+local CTabHolder = Instance.new("Frame")
+local scripts_searchbar = Instance.new("Frame")
+local uistroke = Instance.new("UIStroke")
+local uicorner = Instance.new("UICorner")
+local glowshadow = Instance.new("ImageLabel")
+local searchBtn = Instance.new("ImageButton")
+local searchicon = Instance.new("ImageLabel")
+local uicorner_2 = Instance.new("UICorner")
+local searcherBox = Instance.new("TextBox")
+local scriptsHolder = Instance.new("ScrollingFrame")
+local UIGridLayout = Instance.new("UIGridLayout")
+local scriptsfolder = Instance.new("Folder")
+local cloudscriptBG = Instance.new("ImageLabel")
+local darkshadow = Instance.new("Frame")
+local cloudDesc = Instance.new("TextLabel")
+local cloudTitle = Instance.new("TextLabel")
+local uigradient = Instance.new("UIGradient")
+local cloudExecute = Instance.new("ImageButton")
+local cloudExecIcon = Instance.new("ImageLabel")
+local uicorner_3 = Instance.new("UICorner")
+local verifiedFrame = Instance.new("Frame")
+local verifiedIcon = Instance.new("ImageLabel")
+local verifiedLabel = Instance.new("TextLabel")
+local uicorner_4 = Instance.new("UICorner")
+local uicorner_5 = Instance.new("UICorner")
+local uicorner_6 = Instance.new("UICorner")
+local scriptsPadding = Instance.new("UIPadding")
+
+--
+
+local tweenService = game:GetService("TweenService")
+local playersService = cloneref(game:GetService("Players")).LocalPlayer
+local httpService = cloneref(game:GetService("HttpService"))
+
+
+local UserData = {
+USERNAME = playersService.Name,
+DISPLAY_NAME = playersService.DisplayName,
+HWID = gethwid()
+}
+
+local utils = {
+newidentity = function(length)
+length = length or 10
+    local charset = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+    local identity = ""
+    
+    math.randomseed(os.time())
+    
+    for i = 1, length do
+        local randIndex = math.random(1, #charset)
+        identity = identity .. charset:sub(randIndex, randIndex)
+    end
+    
+    return identity
+end,
+
+hoverEffect = function(obj: instance)
+	obj.MouseEnter:Connect(function()
+
+		tweenService:Create(obj, TweenInfo.new(0.2, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {
+         Transparency = 0.2
+		}):Play()
+
+	end)
+	
+	obj.MouseLeave:Connect(function()
+
+		tweenService:Create(obj, TweenInfo.new(0.2, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {
+			Transparency = 0
+		}):Play()
+
+	end)
+end,
+
+ MainToggle = Instance.new("ImageButton"), -- temp
+ tglCorner = Instance.new("UICorner") 
+}
+
+-- Sodium-Ware black and white palette
+utils.theme = {
+	accent = Color3.fromRGB(245, 245, 245),
+	accent2 = Color3.fromRGB(95, 95, 95), -- fills that carry white text
+	active = Color3.fromRGB(95, 95, 95),
+	idle = Color3.fromRGB(150, 150, 150),
+	on = Color3.fromRGB(34, 197, 94),
+	idleText = Color3.fromRGB(140, 140, 140),
+	row = Color3.fromRGB(20, 20, 20),
+	button = Color3.fromRGB(36, 36, 36),
+}
+utils.logo = "rbxthumb://type=Asset&id=110305832777136&w=150&h=150"
+
+-- header icon x, resting y and selected y, and underline x per tab
+utils.toggleTab = function(tab: string)
+	local tabs = {
+		home = {page = HTabHolder, icon = HOME_ICON, x = 535, y = 9, up = 7, bar = 531},
+		executor = {page = ETabHolder, icon = EXECUTOR_ICON, x = 503, y = 11, up = 8, bar = 496},
+		cloud = {page = CTabHolder, icon = CLOUD_SCRIPTS_ICON, x = 463, y = 11, up = 8, bar = 462},
+		players = {page = utils.playersPage, icon = utils.playersIcon, x = 427, y = 11, up = 8, bar = 421},
+	}
+	if not tabs[tab] then
+		return
+	end
+	for name, t in pairs(tabs) do
+		if t.page then
+			local selected = name == tab
+			t.page.Visible = selected
+			t.icon.ImageColor3 = selected and utils.theme.accent or utils.theme.idle
+			t.icon.Position = UDim2.new(0, t.x, 0, selected and t.up or t.y)
+		end
+	end
+	bar.Position = UDim2.new(0, tabs[tab].bar, 0, 32)
+end
+
+SodiumWareiOS.Name = "SodiumWare Android"
+SodiumWareiOS.ResetOnSpawn = false
+SodiumWareiOS.Parent = gethui()
+
+utils.MainToggle.Name = "MainToggle"
+utils.MainToggle.Parent = SodiumWareiOS
+utils.MainToggle.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+utils.MainToggle.BorderColor3 = Color3.fromRGB(0, 0, 0)
+utils.MainToggle.BorderSizePixel = 0
+utils.MainToggle.BackgroundTransparency = 1 
+utils.MainToggle.ImageTransparency = 1 
+utils.MainToggle.Position = UDim2.new(0.821321309, 0, 0.219251335, 0)
+utils.MainToggle.Size = UDim2.new(0, 46, 0, 46)
+utils.MainToggle.AutoButtonColor = false
+utils.MainToggle.Image = utils.logo
+utils.MainToggle.ScaleType = Enum.ScaleType.Stretch
+utils.MainToggle.ImageColor3 = Color3.fromRGB(199, 199, 199)
+utils.MainToggle.Visible = false 
+
+utils.tglCorner.CornerRadius = UDim.new(0.3, 0)
+utils.tglCorner.Name = "tglCorner"
+utils.tglCorner.Parent = utils.MainToggle
+
+Menu.Name = "Menu"
+Menu.Parent = SodiumWareiOS
+Menu.AnchorPoint = Vector2.new(0.5, 0.5)
+Menu.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Menu.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Menu.BorderSizePixel = 0
+Menu.Position = UDim2.new(0.5, 0, 0.5, 0)
+Menu.Size = UDim2.new(0, 571, 0, 290)
+Menu.Visible = true
+
+Header.Name = "Header"
+Header.Parent = Menu
+Header.BackgroundColor3 = Color3.fromRGB(11, 11, 11)
+Header.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Header.BorderSizePixel = 0
+Header.Size = UDim2.new(0, 571, 0, 35)
+
+bar.Name = "bar"
+bar.Parent = Header
+bar.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+bar.BorderColor3 = Color3.fromRGB(39, 39, 39)
+bar.BorderSizePixel = 0
+bar.Position = UDim2.new(0, 531, 0, 32)
+bar.Size = UDim2.new(0, 31, 0, 3)
+
+UIGradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient.Rotation = 358.1520080566406
+UIGradient.Parent = bar
+
+UICorner.CornerRadius = UDim.new(0, 10)
+UICorner.Parent = bar
+
+CTCzone.Name = "CTCzone"
+CTCzone.Parent = Header
+CTCzone.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+CTCzone.BorderColor3 = Color3.fromRGB(39, 39, 39)
+CTCzone.BorderSizePixel = 0
+CTCzone.BackgroundTransparency = 1
+CTCzone.Position = UDim2.new(0, 7, 0, 0)
+CTCzone.Size = UDim2.new(0, 243, 0, 35)
+CTCzone.ImageTransparency = 1
+CTCzone.AutoButtonColor = false
+
+SodiumWare.Name = "SodiumWare"
+SodiumWare.Parent = CTCzone
+SodiumWare.BackgroundTransparency = 1.000
+SodiumWare.BorderColor3 = Color3.fromRGB(39, 39, 39)
+SodiumWare.BorderSizePixel = 0
+SodiumWare.Position = UDim2.new(0, 31, 0.3, -1)
+SodiumWare.Size = UDim2.new(0, 127, 0, 16)
+SodiumWare.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Italic) 
+SodiumWare.Text = "Sodium-Ware"
+SodiumWare.TextColor3 = Color3.fromRGB(235, 235, 235)
+SodiumWare.TextSize = 14.000
+SodiumWare.TextXAlignment = Enum.TextXAlignment.Left
+SodiumWare.TextYAlignment = Enum.TextYAlignment.Top
+
+AWlogo.Name = "AWlogo"
+AWlogo.Parent = CTCzone
+AWlogo.BackgroundTransparency = 1.000
+AWlogo.BorderColor3 = Color3.fromRGB(39, 39, 39)
+AWlogo.BorderSizePixel = 0
+AWlogo.Position = UDim2.new(0, 4, 0, 6)
+AWlogo.Size = UDim2.new(0, 23, 0, 23)
+AWlogo.Image = utils.logo
+
+versionBG.Name = "versionBG"
+versionBG.Parent = CTCzone
+versionBG.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+versionBG.BorderColor3 = Color3.fromRGB(39, 39, 39)
+versionBG.BorderSizePixel = 0
+versionBG.Position = UDim2.new(0, 180, 0.200000003, 1)
+versionBG.Size = UDim2.new(0, 63, 0, 15)
+
+V002.Name = "V0.1"
+V002.Parent = versionBG
+V002.BackgroundTransparency = 1.000
+V002.BorderColor3 = Color3.fromRGB(39, 39, 39)
+V002.BorderSizePixel = 0
+V002.Position = UDim2.new(0, 0, 0, 1)
+V002.Size = UDim2.new(0, 63, 1, 0)
+V002.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+V002.Text = "V0.0.1"
+V002.TextColor3 = Color3.fromRGB(235, 235, 235)
+V002.TextSize = 14
+
+UIGradient_2.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_2.Parent = versionBG
+
+UICorner_2.CornerRadius = UDim.new(0, 5)
+UICorner_2.Parent = versionBG
+
+ios.Name = "ios"
+ios.Parent = CTCzone
+ios.BackgroundTransparency = 1.000
+ios.BorderColor3 = Color3.fromRGB(39, 39, 39)
+ios.BorderSizePixel = 0
+ios.Position = UDim2.new(0, 114, 0.3, -1)
+ios.Size = UDim2.new(0, 62, 0, 16)
+ios.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Italic)
+ios.Text = "| Android"
+ios.TextColor3 = Color3.fromRGB(255, 255, 255)
+ios.TextSize = 14.000
+ios.TextXAlignment = Enum.TextXAlignment.Left
+ios.TextYAlignment = Enum.TextYAlignment.Top
+
+UIGradient_3.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_3.Rotation = 357.22601318359375
+UIGradient_3.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.50, 0.00), NumberSequenceKeypoint.new(1.00, 0.00)}
+UIGradient_3.Parent = ios
+
+UICorner_3.CornerRadius = UDim.new(0, 10)
+UICorner_3.Parent = Header
+
+HOME_ICON.Name = "HOME_ICON"
+HOME_ICON.Parent = Header
+HOME_ICON.Active = false
+HOME_ICON.BackgroundTransparency = 1.000
+HOME_ICON.BorderColor3 = Color3.fromRGB(39, 39, 39)
+HOME_ICON.BorderSizePixel = 0
+HOME_ICON.Position = UDim2.new(0, 535, 0, 7)
+HOME_ICON.Selectable = false
+HOME_ICON.Size = UDim2.new(0, 23, 0, 23)
+HOME_ICON.AutoButtonColor = false
+HOME_ICON.Image = "http://www.roblox.com/asset/?id=17810121098"
+HOME_ICON.ImageColor3 = utils.theme.accent
+
+EXECUTOR_ICON.Name = "EXECUTOR_ICON"
+EXECUTOR_ICON.Parent = Header
+EXECUTOR_ICON.Active = false
+EXECUTOR_ICON.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+EXECUTOR_ICON.BackgroundTransparency = 1.000
+EXECUTOR_ICON.BorderColor3 = Color3.fromRGB(39, 39, 39)
+EXECUTOR_ICON.BorderSizePixel = 0
+EXECUTOR_ICON.Position = UDim2.new(0, 503, 0, 11)
+EXECUTOR_ICON.Selectable = false
+EXECUTOR_ICON.Size = UDim2.new(0, 20, 0, 20)
+EXECUTOR_ICON.AutoButtonColor = false
+EXECUTOR_ICON.Image = "http://www.roblox.com/asset/?id=17810097965"
+EXECUTOR_ICON.ImageColor3 = utils.theme.idle
+
+CLOUD_SCRIPTS_ICON.Name = "CLOUD_SCRIPTS_ICON"
+CLOUD_SCRIPTS_ICON.Parent = Header
+CLOUD_SCRIPTS_ICON.Active = false
+CLOUD_SCRIPTS_ICON.BackgroundTransparency = 1.000
+CLOUD_SCRIPTS_ICON.BorderColor3 = Color3.fromRGB(39, 39, 39)
+CLOUD_SCRIPTS_ICON.BorderSizePixel = 0
+CLOUD_SCRIPTS_ICON.Position = UDim2.new(0, 463, 0, 11)
+CLOUD_SCRIPTS_ICON.Selectable = false
+CLOUD_SCRIPTS_ICON.Size = UDim2.new(0, 29, 0, 19)
+CLOUD_SCRIPTS_ICON.AutoButtonColor = false
+CLOUD_SCRIPTS_ICON.Image = "http://www.roblox.com/asset/?id=17810085779"
+CLOUD_SCRIPTS_ICON.ImageColor3 = utils.theme.idle
+
+HTabHolder.Name = "HTabHolder"
+HTabHolder.Parent = Menu
+HTabHolder.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+HTabHolder.BorderColor3 = Color3.fromRGB(39, 39, 39)
+HTabHolder.BorderSizePixel = 0
+HTabHolder.Position = UDim2.new(0, 0, 0, 37)
+HTabHolder.Size = UDim2.new(0, 571, 0, 246)
+HTabHolder.Visible = true
+
+Section1.Name = "Section1"
+Section1.Parent = HTabHolder
+Section1.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+Section1.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Section1.BorderSizePixel = 0
+Section1.Position = UDim2.new(0, 11, 0, 7)
+Section1.Size = UDim2.new(0, 246, 0, 236)
+
+PlayerDisplayName.Name = "PlayerDisplayName"
+PlayerDisplayName.Parent = Section1
+PlayerDisplayName.BackgroundTransparency = 1.000
+PlayerDisplayName.BorderColor3 = Color3.fromRGB(39, 39, 39)
+PlayerDisplayName.BorderSizePixel = 0
+PlayerDisplayName.Position = UDim2.new(0, 8, 0, 7)
+PlayerDisplayName.Size = UDim2.new(0, 166, 0, 22)
+PlayerDisplayName.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+PlayerDisplayName.Text = UserData.DISPLAY_NAME
+PlayerDisplayName.TextColor3 = Color3.fromRGB(255, 255, 255)
+PlayerDisplayName.TextSize = 20.000
+PlayerDisplayName.TextXAlignment = Enum.TextXAlignment.Left
+PlayerDisplayName.TextYAlignment = Enum.TextYAlignment.Top
+
+UIGradient_4.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(0.41, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_4.Rotation = 1.8309999704360962
+UIGradient_4.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.41, 0.00), NumberSequenceKeypoint.new(1.00, 0.00)}
+UIGradient_4.Parent = PlayerDisplayName
+
+KeyTime.Name = "KeyTime"
+KeyTime.Parent = Section1
+KeyTime.BackgroundTransparency = 1.000
+KeyTime.BorderColor3 = Color3.fromRGB(39, 39, 39)
+KeyTime.BorderSizePixel = 0
+KeyTime.Position = UDim2.new(0, 75, 0, 80)
+KeyTime.Size = UDim2.new(0, 155, 0, 15)
+KeyTime.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+KeyTime.Text = "23h - 59m"
+KeyTime.TextColor3 = Color3.fromRGB(255, 255, 255)
+KeyTime.TextSize = 15.000
+KeyTime.TextXAlignment = Enum.TextXAlignment.Left
+
+UIGradient_5.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(0.41, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_5.Rotation = 1.8309999704360962
+UIGradient_5.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.41, 0.00), NumberSequenceKeypoint.new(1.00, 0.00)}
+UIGradient_5.Parent = KeyTime
+
+PlayerUsername.Name = "PlayerUsername"
+PlayerUsername.Parent = Section1
+PlayerUsername.BackgroundTransparency = 1.000
+PlayerUsername.BorderColor3 = Color3.fromRGB(39, 39, 39)
+PlayerUsername.BorderSizePixel = 0
+PlayerUsername.Position = UDim2.new(0, 8, 0, 26)
+PlayerUsername.Size = UDim2.new(0, 166, 0, 15)
+PlayerUsername.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+PlayerUsername.Text = "@" .. UserData.USERNAME
+PlayerUsername.TextColor3 = Color3.fromRGB(255, 255, 255)
+PlayerUsername.TextSize = 11.000
+PlayerUsername.TextXAlignment = Enum.TextXAlignment.Left
+PlayerUsername.TextYAlignment = Enum.TextYAlignment.Top
+
+UIGradient_6.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(52, 52, 52)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(88, 88, 88))}
+UIGradient_6.Parent = PlayerUsername
+
+PlanInfo.Name = "PlanInfo"
+PlanInfo.Parent = Section1
+PlanInfo.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+PlanInfo.BorderColor3 = Color3.fromRGB(39, 39, 39)
+PlanInfo.BorderSizePixel = 0
+PlanInfo.Position = UDim2.new(0, 181, 0, 7)
+PlanInfo.Size = UDim2.new(0, 56, 0, 11)
+PlanInfo.ZIndex = 2
+
+PlanTypeLabel.Name = "PlanTypeLabel"
+PlanTypeLabel.Parent = PlanInfo
+PlanTypeLabel.ZIndex = 2
+PlanTypeLabel.BackgroundTransparency = 1.000
+PlanTypeLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+PlanTypeLabel.BorderSizePixel = 0
+PlanTypeLabel.Position = UDim2.new(0, 16, 0.07, 0)
+PlanTypeLabel.Size = UDim2.new(0, 36, 1, 0)
+PlanTypeLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+PlanTypeLabel.Text = "PREMIUM"
+PlanTypeLabel.TextColor3 = Color3.fromRGB(244, 244, 244)
+PlanTypeLabel.TextSize = 9.000
+PlanTypeLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+UIGradient_7.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_7.Rotation = 357.1390075683594
+UIGradient_7.Parent = PlanInfo
+
+UICorner_4.CornerRadius = UDim.new(0, 13)
+UICorner_4.Parent = PlanInfo
+
+PREMIUM_BADGE_ICON.Name = "PREMIUM_BADGE_ICON"
+PREMIUM_BADGE_ICON.Parent = PlanInfo
+PREMIUM_BADGE_ICON.Active = false
+PREMIUM_BADGE_ICON.ZIndex = 2
+PREMIUM_BADGE_ICON.BackgroundTransparency = 1.000
+PREMIUM_BADGE_ICON.BorderColor3 = Color3.fromRGB(39, 39, 39)
+PREMIUM_BADGE_ICON.BorderSizePixel = 0
+PREMIUM_BADGE_ICON.Position = UDim2.new(0, 5, 0, 1)
+PREMIUM_BADGE_ICON.Selectable = false
+PREMIUM_BADGE_ICON.Size = UDim2.new(0, 8, 0, 8)
+PREMIUM_BADGE_ICON.Image = "http://www.roblox.com/asset/?id=17810407072"
+
+separator.Name = "separator"
+separator.Parent = Section1
+separator.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+separator.BorderColor3 = Color3.fromRGB(39, 39, 39)
+separator.BorderSizePixel = 0
+separator.Position = UDim2.new(0, 10, 0, 55)
+separator.Size = UDim2.new(0, 227, 0, 1)
+
+UIGradient_8.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(0.55, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_8.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 1.00), NumberSequenceKeypoint.new(0.55, 0.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+UIGradient_8.Parent = separator
+
+KeyStatus.Name = "KeyStatus"
+KeyStatus.Parent = Section1
+KeyStatus.BackgroundTransparency = 1.000
+KeyStatus.BorderColor3 = Color3.fromRGB(39, 39, 39)
+KeyStatus.BorderSizePixel = 0
+KeyStatus.Position = UDim2.new(0, 10, 0, 66)
+KeyStatus.Size = UDim2.new(0, 59, 0, 14)
+KeyStatus.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+KeyStatus.Text = "Key Status:"
+KeyStatus.TextColor3 = Color3.fromRGB(255, 255, 255)
+KeyStatus.TextSize = 12.000
+KeyStatus.TextXAlignment = Enum.TextXAlignment.Left
+
+expirationLabel.Name = "expirationLabel"
+expirationLabel.Parent = Section1
+expirationLabel.BackgroundTransparency = 1.000
+expirationLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+expirationLabel.BorderSizePixel = 0
+expirationLabel.Position = UDim2.new(0, 10, 0, 78)
+expirationLabel.Size = UDim2.new(0, 58, 0, 19)
+expirationLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+expirationLabel.Text = "Expires in:"
+expirationLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+expirationLabel.TextSize = 15.000
+expirationLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+keyStatusInfoLabel.Name = "keyStatusInfoLabel"
+keyStatusInfoLabel.Parent = Section1
+keyStatusInfoLabel.BackgroundTransparency = 1.000
+keyStatusInfoLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+keyStatusInfoLabel.BorderSizePixel = 0
+keyStatusInfoLabel.Position = UDim2.new(0, 67, 0, 66)
+keyStatusInfoLabel.Size = UDim2.new(0, 59, 0, 14)
+keyStatusInfoLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+keyStatusInfoLabel.Text = "Active"
+keyStatusInfoLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+keyStatusInfoLabel.TextSize = 12.000
+keyStatusInfoLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+UIGradient_9.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(178, 178, 178)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(143, 143, 143))}
+UIGradient_9.Rotation = 4.052000045776367
+UIGradient_9.Parent = keyStatusInfoLabel
+
+retoreKey.Name = "retoreKey"
+retoreKey.Parent = Section1
+retoreKey.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+retoreKey.BorderColor3 = Color3.fromRGB(39, 39, 39)
+retoreKey.BorderSizePixel = 0
+retoreKey.Position = UDim2.new(0, 9, 0, 126)
+retoreKey.Size = UDim2.new(0, 224, 0, 16)
+
+restoreKeyLabel.Name = "restoreKeyLabel"
+restoreKeyLabel.Parent = retoreKey
+restoreKeyLabel.BackgroundTransparency = 1.000
+restoreKeyLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+restoreKeyLabel.BorderSizePixel = 0
+restoreKeyLabel.Position = UDim2.new(0, 60, 0, 0)
+restoreKeyLabel.Size = UDim2.new(0, 117, 1, 0)
+restoreKeyLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+restoreKeyLabel.Text = "Restore Key"
+restoreKeyLabel.TextColor3 = Color3.fromRGB(218, 218, 218)
+restoreKeyLabel.TextSize = 13
+
+timeIcon.Name = "timeIcon"
+timeIcon.Parent = retoreKey
+timeIcon.BackgroundTransparency = 1.000
+timeIcon.BorderColor3 = Color3.fromRGB(39, 39, 39)
+timeIcon.BorderSizePixel = 0
+timeIcon.Position = UDim2.new(0, 75, 0, 3)
+timeIcon.Size = UDim2.new(0, 10, 0, 10)
+timeIcon.Image = "http://www.roblox.com/asset/?id=17810156036"
+
+UIGradient_10.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(45, 45, 45))}
+UIGradient_10.Rotation = 1.3270000219345093
+UIGradient_10.Parent = retoreKey
+
+UICorner_5.CornerRadius = UDim.new(0, 6)
+UICorner_5.Parent = retoreKey
+
+key.Name = "key"
+key.Parent = Section1
+key.BackgroundTransparency = 1.000
+key.BorderColor3 = Color3.fromRGB(39, 39, 39)
+key.BorderSizePixel = 0
+key.Position = UDim2.new(0, 137, 0, 79)
+key.Size = UDim2.new(0, 13, 0, 13)
+key.Image = "http://www.roblox.com/asset/?id=17810136553"
+
+builtinScriptsHolder.Name = "builtinScriptsHolder"
+builtinScriptsHolder.Parent = Section1
+builtinScriptsHolder.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+builtinScriptsHolder.BackgroundTransparency = 1.000
+builtinScriptsHolder.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinScriptsHolder.BorderSizePixel = 0
+builtinScriptsHolder.Position = UDim2.new(0, 3, 0, 152)
+builtinScriptsHolder.Size = UDim2.new(0, 234, 0, 65)
+
+builtinImage.Name = "builtinImage"
+builtinImage.Parent = builtinScriptsHolder
+builtinImage.BackgroundTransparency = 1.000
+builtinImage.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinImage.BorderSizePixel = 0
+builtinImage.Position = UDim2.new(0, 5, 0, 1)
+builtinImage.Size = UDim2.new(0, 229, 0, 63)
+builtinImage.Image = "rbxassetid://17814482138"
+
+UICorner_6.CornerRadius = UDim.new(0, 5)
+UICorner_6.Parent = builtinImage
+
+builtinFrame.Name = "builtinFrame"
+builtinFrame.Parent = builtinScriptsHolder
+builtinFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+builtinFrame.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinFrame.BorderSizePixel = 0
+builtinFrame.Position = UDim2.new(0, 4, 0, 1)
+builtinFrame.Size = UDim2.new(0, 230, 0, 63)
+
+builtinTitle.Name = "builtinTitle"
+builtinTitle.Parent = builtinFrame
+builtinTitle.BackgroundTransparency = 1.000
+builtinTitle.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinTitle.BorderSizePixel = 0
+builtinTitle.Position = UDim2.new(0, 12, 0, 11)
+builtinTitle.Size = UDim2.new(0, 188, 0, 11)
+builtinTitle.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+builtinTitle.Text = "Infinite Yield Universal"
+builtinTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+builtinTitle.TextSize = 14.000
+builtinTitle.TextWrapped = true
+builtinTitle.TextXAlignment = Enum.TextXAlignment.Left
+
+builtinInfo.Name = "builtinInfo"
+builtinInfo.Parent = builtinFrame
+builtinInfo.BackgroundTransparency = 1.000
+builtinInfo.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinInfo.BorderSizePixel = 0
+builtinInfo.Position = UDim2.new(0, 12, 0, 25)
+builtinInfo.Size = UDim2.new(0, 183, 0, 31)
+builtinInfo.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+builtinInfo.Text = "Script for administrator commands for all games, featuring over 150 FE scripts"
+builtinInfo.TextColor3 = Color3.fromRGB(155, 155, 155)
+builtinInfo.TextSize = 9.000
+builtinInfo.TextWrapped = true
+builtinInfo.TextXAlignment = Enum.TextXAlignment.Left
+builtinInfo.TextYAlignment = Enum.TextYAlignment.Top
+
+UIGradient_11.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(5, 5, 5))}
+UIGradient_11.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(1.00, 0.42)}
+UIGradient_11.Parent = builtinFrame
+
+UICorner_7.CornerRadius = UDim.new(0, 5)
+UICorner_7.Parent = builtinFrame
+
+builtinRun.Name = "builtinRun"
+builtinRun.Parent = builtinFrame
+builtinRun.Active = false
+builtinRun.BackgroundColor3 = Color3.fromRGB(40, 40, 40)
+builtinRun.BorderColor3 = Color3.fromRGB(39, 39, 39)
+builtinRun.BorderSizePixel = 0
+builtinRun.Position = UDim2.new(0, 188, 0, 46)
+builtinRun.Selectable = false
+builtinRun.Size = UDim2.new(0, 38, 0, 13)
+builtinRun.Text = ""
+
+RunIcon.Name = "RunIcon"
+RunIcon.Parent = builtinRun
+RunIcon.BackgroundTransparency = 1.000
+RunIcon.BorderColor3 = Color3.fromRGB(39, 39, 39)
+RunIcon.BorderSizePixel = 0
+RunIcon.Position = UDim2.new(0, 5, 0, 1)
+RunIcon.Size = UDim2.new(0, 9, 0, 9)
+RunIcon.Image = "http://www.roblox.com/asset/?id=17810172023"
+
+RunLabel.Name = "RunLabel"
+RunLabel.Parent = builtinRun
+RunLabel.BackgroundTransparency = 1.000
+RunLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+RunLabel.BorderSizePixel = 0
+RunLabel.Position = UDim2.new(0, 16, 0, 2)
+RunLabel.Size = UDim2.new(0, 21, 0, 9)
+RunLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+RunLabel.Text = "Run"
+RunLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+RunLabel.TextSize = 10
+RunLabel.TextXAlignment = Enum.TextXAlignment.Left
+RunLabel.TextYAlignment = Enum.TextYAlignment.Bottom
+
+UICorner_8.CornerRadius = UDim.new(0, 3)
+UICorner_8.Parent = builtinRun
+
+hwidLabel.Name = "hwidLabel"
+hwidLabel.Parent = Section1
+hwidLabel.BackgroundTransparency = 1.000
+hwidLabel.BorderColor3 = Color3.fromRGB(39, 39, 39)
+hwidLabel.BorderSizePixel = 0
+hwidLabel.Position = UDim2.new(0, 133, 0, 43)
+hwidLabel.Size = UDim2.new(0, 103, 0, 10)
+hwidLabel.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+hwidLabel.Text = "HWID: " .. UserData.HWID 
+hwidLabel.AutoButtonColor = false 
+hwidLabel.TextColor3 = utils.theme.accent
+hwidLabel.TextXAlignment = Enum.TextXAlignment.Right
+hwidLabel.TextYAlignment = Enum.TextYAlignment.Bottom
+
+UICorner_9.CornerRadius = UDim.new(0, 7)
+UICorner_9.Parent = Section1
+
+KEYdecFrame.Name = "KEYdecFrame"
+KEYdecFrame.Parent = Section1
+KEYdecFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+KEYdecFrame.BorderColor3 = Color3.fromRGB(39, 39, 39)
+KEYdecFrame.BorderSizePixel = 0
+KEYdecFrame.Position = UDim2.new(0, 7, 0, 101)
+KEYdecFrame.Size = UDim2.new(0, 226, 0, 17)
+KEYdecFrame.ZIndex = 2
+KEYdecFrame.Image = "http://www.roblox.com/asset/?id=17810357482"
+
+_100.Name = "100%"
+_100.Parent = KEYdecFrame
+_100.BackgroundTransparency = 1.000
+_100.ZIndex = 2
+_100.BorderColor3 = Color3.fromRGB(39, 39, 39)
+_100.BorderSizePixel = 0
+_100.Position = UDim2.new(0, 61, 0, 0)
+_100.Size = UDim2.new(0, 113, 0, 18)
+_100.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+_100.Text = "100%"
+_100.TextColor3 = Color3.fromRGB(224, 224, 224)
+_100.TextSize = 14
+
+UICorner_10.CornerRadius = UDim.new(0, 4)
+UICorner_10.Parent = KEYdecFrame
+
+Frame6.Name = "Frame 6"
+Frame6.Parent = Section1
+Frame6.BackgroundColor3 = utils.theme.accent
+Frame6.BackgroundTransparency = 1.000
+Frame6.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Frame6.BorderSizePixel = 0
+Frame6.Position = UDim2.new(0, 147, 0, -13)
+Frame6.Size = UDim2.new(0, 124, 0, 54)
+Frame6.Image = "rbxassetid://17823807869"
+
+Glow.Name = "Glow"
+Glow.Parent = Section1
+Glow.BackgroundColor3 = utils.theme.accent
+Glow.BackgroundTransparency = 1.000
+Glow.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Glow.BorderSizePixel = 0
+Glow.Position = UDim2.new(0, -6, 0, 78)
+Glow.Size = UDim2.new(0, 256, 0, 55)
+Glow.Image = "rbxassetid://17823872621"
+
+Featured.Name = "Featured"
+Featured.Parent = HTabHolder
+Featured.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+Featured.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Featured.BorderSizePixel = 0
+Featured.Position = UDim2.new(0, 264, 0, 155)
+Featured.Size = UDim2.new(0, 290, 0, 88)
+
+Advertisement.Name = "Advertisement"
+Advertisement.Parent = Featured
+Advertisement.BackgroundTransparency = 1.000
+Advertisement.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Advertisement.BorderSizePixel = 0
+Advertisement.Position = UDim2.new(0, 71, 0, 5)
+Advertisement.Size = UDim2.new(0, 147, 0, 21)
+Advertisement.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+Advertisement.Text = "Join our Discord server!"
+Advertisement.TextColor3 = Color3.fromRGB(255, 255, 255)
+Advertisement.TextSize = 15.000
+
+separator3.Name = "separator3"
+separator3.Parent = Featured
+separator3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+separator3.BorderColor3 = Color3.fromRGB(39, 39, 39)
+separator3.BorderSizePixel = 0
+separator3.Position = UDim2.new(0, 31, 0, 25)
+separator3.Size = UDim2.new(0, 227, 0, 1)
+
+UIGradient_12.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(0.55, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_12.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 1.00), NumberSequenceKeypoint.new(0.55, 0.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+UIGradient_12.Parent = separator3
+
+discordFrame.Name = "discordFrame"
+discordFrame.Parent = Featured
+discordFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+discordFrame.BorderColor3 = Color3.fromRGB(39, 39, 39)
+discordFrame.BorderSizePixel = 0
+discordFrame.Position = UDim2.new(0, 8, 0, 32)
+discordFrame.Size = UDim2.new(0, 272, 0, 47)
+
+discordLogo.Name = "discordLogo"
+discordLogo.Parent = discordFrame
+discordLogo.BackgroundTransparency = 1.000
+discordLogo.BorderColor3 = Color3.fromRGB(39, 39, 39)
+discordLogo.BorderSizePixel = 0
+discordLogo.Position = UDim2.new(0, 15, 0, 6)
+discordLogo.Size = UDim2.new(0, 35, 0, 35)
+discordLogo.Image = "http://www.roblox.com/asset/?id=17810146555"
+
+discordLink.Name = "discordLink"
+discordLink.Parent = discordFrame
+discordLink.BackgroundTransparency = 1.000
+discordLink.BorderColor3 = Color3.fromRGB(39, 39, 39)
+discordLink.BorderSizePixel = 0
+discordLink.Position = UDim2.new(0, 61, 0, 15)
+discordLink.Size = UDim2.new(0, 183, 0, 19)
+discordLink.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+discordLink.Text = "Sodium-Ware" -- put your invite here
+discordLink.TextColor3 = Color3.fromRGB(255, 255, 255)
+discordLink.TextSize = 20.000
+
+UIGradient_13.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(45, 45, 45))}
+UIGradient_13.Rotation = 0.8709999918937683
+UIGradient_13.Parent = discordFrame
+
+UICorner_11.CornerRadius = UDim.new(0, 7)
+UICorner_11.Parent = discordFrame
+
+UICorner_12.CornerRadius = UDim.new(0, 7)
+UICorner_12.Parent = Featured
+
+Section2.Name = "Section2"
+Section2.Parent = HTabHolder
+Section2.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+Section2.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Section2.BorderSizePixel = 0
+Section2.ClipsDescendants = true
+Section2.Position = UDim2.new(0, 265, 0, 7)
+Section2.Size = UDim2.new(0, 289, 0, 138)
+
+devsInfo.Name = "devsInfo"
+devsInfo.Parent = Section2
+devsInfo.BackgroundTransparency = 1.000
+devsInfo.BorderColor3 = Color3.fromRGB(39, 39, 39)
+devsInfo.BorderSizePixel = 0
+devsInfo.Position = UDim2.new(0, 6, 0, 5)
+devsInfo.Size = UDim2.new(0, 178, 0, 13)
+devsInfo.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+devsInfo.Text = "Developed by"
+devsInfo.TextColor3 = Color3.fromRGB(224, 224, 224)
+devsInfo.TextSize = 12.000
+devsInfo.TextXAlignment = Enum.TextXAlignment.Left
+devsInfo.TextYAlignment = Enum.TextYAlignment.Top
+
+separator_2.Name = "separator"
+separator_2.Parent = Section2
+separator_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+separator_2.BorderColor3 = Color3.fromRGB(39, 39, 39)
+separator_2.BorderSizePixel = 0
+separator_2.Position = UDim2.new(0, 0, 0, 23)
+separator_2.Size = UDim2.new(0, 170, 0, 1)
+
+UIGradient_14.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent), ColorSequenceKeypoint.new(0.28, utils.theme.accent), ColorSequenceKeypoint.new(1.00, utils.theme.accent)}
+UIGradient_14.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(0.28, 0.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+UIGradient_14.Parent = separator_2
+
+devslisting.Name = "devslisting"
+devslisting.Parent = Section2
+devslisting.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+devslisting.BorderColor3 = Color3.fromRGB(39, 39, 39)
+devslisting.BorderSizePixel = 0
+devslisting.Position = UDim2.new(0, 6, 0, 29)
+devslisting.Selectable = false
+devslisting.Size = UDim2.new(0, 275, 0, 176)
+devslisting.ScrollBarThickness = 0
+
+EXC.Name = "EXC"
+EXC.Parent = devslisting
+EXC.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+EXC.BorderColor3 = Color3.fromRGB(39, 39, 39)
+EXC.BorderSizePixel = 0
+EXC.Position = UDim2.new(0, 0, 0, 3)
+EXC.Size = UDim2.new(0, 275, 0, 35)
+
+exc.Name = "exc"
+exc.Parent = EXC
+exc.BackgroundTransparency = 1.000
+exc.BorderColor3 = Color3.fromRGB(39, 39, 39)
+exc.BorderSizePixel = 0
+exc.Position = UDim2.new(0, 10, 0, 4)
+exc.Size = UDim2.new(0, 27, 0, 27)
+exc.Image = "http://www.roblox.com/asset/?id=17810399970"
+
+UIStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke.Color = Color3.fromRGB(124, 124, 124)
+UIStroke.Parent = exc
+
+UICorner_13.CornerRadius = UDim.new(0, 5)
+UICorner_13.Parent = exc
+
+UDException.Name = "UDException"
+UDException.Parent = EXC
+UDException.BackgroundTransparency = 1.000
+UDException.BorderColor3 = Color3.fromRGB(39, 39, 39)
+UDException.BorderSizePixel = 0
+UDException.Position = UDim2.new(0, 45, 0, 10)
+UDException.Size = UDim2.new(0, 90, 0, 18)
+UDException.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+UDException.Text = "UDException"
+UDException.TextColor3 = Color3.fromRGB(255, 255, 255)
+UDException.TextSize = 14.000
+UDException.TextXAlignment = Enum.TextXAlignment.Left
+
+Frame32.Name = "Frame 32"
+Frame32.Parent = EXC
+Frame32.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame32.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Frame32.BorderSizePixel = 0
+Frame32.Position = UDim2.new(0, 200, 0, 9)
+Frame32.Size = UDim2.new(0, 67, 0, 19)
+
+FOUNDER.Name = "FOUNDER"
+FOUNDER.Parent = Frame32
+FOUNDER.BackgroundTransparency = 1.000
+FOUNDER.BorderColor3 = Color3.fromRGB(39, 39, 39)
+FOUNDER.BorderSizePixel = 0
+FOUNDER.Position = UDim2.new(0, 7, 0, 5)
+FOUNDER.Size = UDim2.new(0, 52, 0, 10)
+FOUNDER.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+FOUNDER.Text = "FOUNDER"
+FOUNDER.TextColor3 = Color3.fromRGB(255, 255, 255)
+FOUNDER.TextSize = 10.000
+
+UIGradient_15.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_15.Rotation = 349.7850036621094
+UIGradient_15.Parent = Frame32
+
+UICorner_14.Parent = Frame32
+
+UIGradient_16.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_16.Rotation = 359.16900634765625
+UIGradient_16.Parent = EXC
+
+UICorner_15.CornerRadius = UDim.new(0, 5)
+UICorner_15.Parent = EXC
+
+TABLE.Name = "TABLE"
+TABLE.Parent = devslisting
+TABLE.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TABLE.BorderColor3 = Color3.fromRGB(39, 39, 39)
+TABLE.BorderSizePixel = 0
+TABLE.Position = UDim2.new(0, 0, 0, 48)
+TABLE.Size = UDim2.new(0, 275, 0, 35)
+
+tablePFP.Name = "tablePFP"
+tablePFP.Parent = TABLE
+tablePFP.BackgroundTransparency = 1.000
+tablePFP.BorderColor3 = Color3.fromRGB(39, 39, 39)
+tablePFP.BorderSizePixel = 0
+tablePFP.Position = UDim2.new(0, 10, 0, 4)
+tablePFP.Size = UDim2.new(0, 27, 0, 27)
+tablePFP.Image = "http://www.roblox.com/asset/?id=17810299827"
+
+UIStroke_2.Color = Color3.fromRGB(124, 124, 124)
+UIStroke_2.Parent = tablePFP
+
+UICorner_16.CornerRadius = UDim.new(0, 5)
+UICorner_16.Parent = tablePFP
+
+TableUD.Name = "TableUD"
+TableUD.Parent = TABLE
+TableUD.BackgroundTransparency = 1.000
+TableUD.BorderColor3 = Color3.fromRGB(39, 39, 39)
+TableUD.BorderSizePixel = 0
+TableUD.Position = UDim2.new(0, 45, 0, 10)
+TableUD.Size = UDim2.new(0, 90, 0, 18)
+TableUD.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+TableUD.Text = "TableUD"
+TableUD.TextColor3 = Color3.fromRGB(255, 255, 255)
+TableUD.TextSize = 14.000
+TableUD.TextXAlignment = Enum.TextXAlignment.Left
+
+Frame32_2.Name = "Frame 32"
+Frame32_2.Parent = TABLE
+Frame32_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame32_2.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Frame32_2.BorderSizePixel = 0
+Frame32_2.Position = UDim2.new(0, 161, 0, 9)
+Frame32_2.Size = UDim2.new(0, 106, 0, 19)
+
+LIBRARYDEVELOPER.Name = "LIBRARY DEVELOPER"
+LIBRARYDEVELOPER.Parent = Frame32_2
+LIBRARYDEVELOPER.BackgroundTransparency = 1.000
+LIBRARYDEVELOPER.BorderColor3 = Color3.fromRGB(39, 39, 39)
+LIBRARYDEVELOPER.BorderSizePixel = 0
+LIBRARYDEVELOPER.Position = UDim2.new(0, 0, 0, 5)
+LIBRARYDEVELOPER.Size = UDim2.new(0, 106, 0, 9)
+LIBRARYDEVELOPER.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+LIBRARYDEVELOPER.Text = "LIBRARY DEVELOPER"
+LIBRARYDEVELOPER.TextColor3 = Color3.fromRGB(255, 255, 255)
+LIBRARYDEVELOPER.TextSize = 10.000
+
+UIGradient_17.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_17.Rotation = 349.7850036621094
+UIGradient_17.Parent = Frame32_2
+
+UICorner_17.Parent = Frame32_2
+
+UIGradient_18.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_18.Rotation = 359.16900634765625
+UIGradient_18.Parent = TABLE
+
+UICorner_18.CornerRadius = UDim.new(0, 5)
+UICorner_18.Parent = TABLE
+
+MODZZ.Name = "MODZZ"
+MODZZ.Parent = devslisting
+MODZZ.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+MODZZ.BorderColor3 = Color3.fromRGB(39, 39, 39)
+MODZZ.BorderSizePixel = 0
+MODZZ.Position = UDim2.new(0, 0, 0, 93)
+MODZZ.Size = UDim2.new(0, 275, 0, 35)
+
+takemodzzPFP.Name = "takemodzzPFP"
+takemodzzPFP.Parent = MODZZ
+takemodzzPFP.BackgroundTransparency = 1.000
+takemodzzPFP.BorderColor3 = Color3.fromRGB(39, 39, 39)
+takemodzzPFP.BorderSizePixel = 0
+takemodzzPFP.Position = UDim2.new(0, 10, 0, 4)
+takemodzzPFP.Size = UDim2.new(0, 27, 0, 27)
+takemodzzPFP.Image = "http://www.roblox.com/asset/?id=17810285443"
+
+UIStroke_3.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke_3.Color = Color3.fromRGB(124, 124, 124)
+UIStroke_3.Parent = takemodzzPFP
+
+UICorner_19.CornerRadius = UDim.new(0, 5)
+UICorner_19.Parent = takemodzzPFP
+
+TakeModzz.Name = "TakeModzz"
+TakeModzz.Parent = MODZZ
+TakeModzz.BackgroundTransparency = 1.000
+TakeModzz.BorderColor3 = Color3.fromRGB(39, 39, 39)
+TakeModzz.BorderSizePixel = 0
+TakeModzz.Position = UDim2.new(0, 45, 0, 10)
+TakeModzz.Size = UDim2.new(0, 90, 0, 18)
+TakeModzz.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+TakeModzz.Text = "TakeModzz"
+TakeModzz.TextColor3 = Color3.fromRGB(255, 255, 255)
+TakeModzz.TextSize = 14.000
+TakeModzz.TextXAlignment = Enum.TextXAlignment.Left
+
+Frame32_3.Name = "Frame 32"
+Frame32_3.Parent = MODZZ
+Frame32_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame32_3.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Frame32_3.BorderSizePixel = 0
+Frame32_3.Position = UDim2.new(0, 187, 0, 9)
+Frame32_3.Size = UDim2.new(0, 80, 0, 19)
+
+UIGradient_19.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_19.Rotation = 349.7850036621094
+UIGradient_19.Parent = Frame32_3
+
+UICorner_20.Parent = Frame32_3
+
+UIDEVELOPER.Name = "UI DEVELOPER"
+UIDEVELOPER.Parent = Frame32_3
+UIDEVELOPER.BackgroundTransparency = 1.000
+UIDEVELOPER.BorderColor3 = Color3.fromRGB(39, 39, 39)
+UIDEVELOPER.BorderSizePixel = 0
+UIDEVELOPER.Position = UDim2.new(0, 2, 0, 5)
+UIDEVELOPER.Size = UDim2.new(0, 76, 0, 10)
+UIDEVELOPER.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+UIDEVELOPER.Text = "UI DEVELOPER"
+UIDEVELOPER.TextColor3 = Color3.fromRGB(255, 255, 255)
+UIDEVELOPER.TextSize = 10.000
+
+UIGradient_20.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(124, 124, 124)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(30, 30, 30))}
+UIGradient_20.Rotation = 359.16900634765625
+UIGradient_20.Parent = MODZZ
+
+UICorner_21.CornerRadius = UDim.new(0, 5)
+UICorner_21.Parent = MODZZ
+
+LOGAN.Name = "LOGAN"
+LOGAN.Parent = devslisting
+LOGAN.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+LOGAN.BorderColor3 = Color3.fromRGB(39, 39, 39)
+LOGAN.BorderSizePixel = 0
+LOGAN.Position = UDim2.new(0, 0, 0, 138)
+LOGAN.Size = UDim2.new(0, 275, 0, 35)
+
+loganPFP.Name = "loganPFP"
+loganPFP.Parent = LOGAN
+loganPFP.BackgroundTransparency = 1.000
+loganPFP.BorderColor3 = Color3.fromRGB(39, 39, 39)
+loganPFP.BorderSizePixel = 0
+loganPFP.Position = UDim2.new(0, 10, 0, 4)
+loganPFP.Size = UDim2.new(0, 27, 0, 27)
+loganPFP.Image = "http://www.roblox.com/asset/?id=17810292301"
+
+UIStroke_4.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+UIStroke_4.Color = Color3.fromRGB(124, 124, 124)
+UIStroke_4.Parent = loganPFP
+
+UICorner_22.CornerRadius = UDim.new(0, 5)
+UICorner_22.Parent = loganPFP
+
+Logan.Name = "Logan"
+Logan.Parent = LOGAN
+Logan.BackgroundTransparency = 1.000
+Logan.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Logan.BorderSizePixel = 0
+Logan.Position = UDim2.new(0, 45, 0, 10)
+Logan.Size = UDim2.new(0, 90, 0, 18)
+Logan.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+Logan.Text = "Logan"
+Logan.TextColor3 = Color3.fromRGB(255, 255, 255)
+Logan.TextSize = 14.000
+Logan.TextXAlignment = Enum.TextXAlignment.Left
+
+Frame32_4.Name = "Frame 32"
+Frame32_4.Parent = LOGAN
+Frame32_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame32_4.BorderColor3 = Color3.fromRGB(39, 39, 39)
+Frame32_4.BorderSizePixel = 0
+Frame32_4.Position = UDim2.new(0, 177, 0, 9)
+Frame32_4.Size = UDim2.new(0, 90, 0, 19)
+
+APIDEVELOPER.Name = "API DEVELOPER"
+APIDEVELOPER.Parent = Frame32_4
+APIDEVELOPER.BackgroundTransparency = 1.000
+APIDEVELOPER.BorderColor3 = Color3.fromRGB(39, 39, 39)
+APIDEVELOPER.BorderSizePixel = 0
+APIDEVELOPER.Position = UDim2.new(0, 3, 0, 5)
+APIDEVELOPER.Size = UDim2.new(0, 84, 0, 10)
+APIDEVELOPER.FontFace =  Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+APIDEVELOPER.Text = "API DEVELOPER"
+APIDEVELOPER.TextColor3 = Color3.fromRGB(255, 255, 255)
+APIDEVELOPER.TextSize = 10.000
+
+UIGradient_21.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, utils.theme.accent2)}
+UIGradient_21.Rotation = 349.7850036621094
+UIGradient_21.Parent = Frame32_4
+
+UICorner_23.Parent = Frame32_4
+
+UIGradient_22.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(130, 130, 130)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(108, 108, 108))}
+UIGradient_22.Rotation = 359.16900634765625
+UIGradient_22.Parent = LOGAN
+
+UICorner_24.CornerRadius = UDim.new(0, 5)
+UICorner_24.Parent = LOGAN
+
+UICorner_25.CornerRadius = UDim.new(0, 10)
+UICorner_25.Parent = Menu
+
+ETabHolder.Name = "ETabHolder"
+ETabHolder.Parent = Menu
+ETabHolder.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ETabHolder.BorderSizePixel = 0
+ETabHolder.Position = UDim2.new(0, 0, 0, 37)
+ETabHolder.Size = UDim2.new(0, 571, 0, 246)
+ETabHolder.Visible = false
+
+cmdBarFrame.Name = "cmdBarFrame"
+cmdBarFrame.Parent = ETabHolder
+cmdBarFrame.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+cmdBarFrame.BorderSizePixel = 0
+cmdBarFrame.Position = UDim2.new(0, 16, 0, 4)
+cmdBarFrame.Size = UDim2.new(0, 540, 0, 28)
+
+cmdBarStroke.Color = Color3.fromRGB(32, 32, 32)
+cmdBarStroke.Parent = cmdBarFrame
+
+cmdBarCorner.CornerRadius = UDim.new(0, 6)
+cmdBarCorner.Parent = cmdBarFrame
+
+cmdBox.Name = "cmdBox"
+cmdBox.Parent = cmdBarFrame
+cmdBox.BackgroundTransparency = 1.000
+cmdBox.BorderSizePixel = 0
+cmdBox.ClearTextOnFocus = false
+cmdBox.ClipsDescendants = true
+cmdBox.Position = UDim2.new(0, 10, 0, 0)
+cmdBox.Size = UDim2.new(0, 424, 1, 0)
+cmdBox.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+cmdBox.PlaceholderColor3 = Color3.fromRGB(79, 79, 79)
+cmdBox.PlaceholderText = "command, e.g. fly 60 / walkspeed 50 / to <player>"
+cmdBox.Text = ""
+cmdBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+cmdBox.TextSize = 13.000
+cmdBox.TextXAlignment = Enum.TextXAlignment.Left
+
+runBtn.Name = "runBtn"
+runBtn.Parent = cmdBarFrame
+runBtn.Active = false
+runBtn.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+runBtn.BorderSizePixel = 0
+runBtn.Position = UDim2.new(0, 444, 0, 3)
+runBtn.Selectable = false
+runBtn.Size = UDim2.new(0, 88, 0, 22)
+runBtn.AutoButtonColor = false
+runBtn.Text = ""
+
+runLabel.Name = "runLabel"
+runLabel.Parent = runBtn
+runLabel.BackgroundTransparency = 1.000
+runLabel.BorderSizePixel = 0
+runLabel.Size = UDim2.new(1, 0, 1, 0)
+runLabel.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+runLabel.Text = "RUN"
+runLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+runLabel.TextSize = 13.000
+
+runGradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, utils.theme.accent2), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(45, 45, 45))}
+runGradient.Rotation = 2.111999988555908
+runGradient.Parent = runBtn
+
+runCorner.CornerRadius = UDim.new(0, 7)
+runCorner.Parent = runBtn
+
+statusLabel.Name = "statusLabel"
+statusLabel.Parent = ETabHolder
+statusLabel.BackgroundTransparency = 1.000
+statusLabel.BorderSizePixel = 0
+statusLabel.Position = UDim2.new(0, 18, 0, 35)
+statusLabel.Size = UDim2.new(0, 536, 0, 14)
+statusLabel.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+statusLabel.Text = "Tap a command below, or type one above. All commands are FE (client side)."
+statusLabel.TextColor3 = Color3.fromRGB(120, 120, 120)
+statusLabel.TextSize = 10.000
+statusLabel.TextTruncate = Enum.TextTruncate.AtEnd
+statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+
+cmdList.Name = "cmdList"
+cmdList.Parent = ETabHolder
+cmdList.Active = true
+cmdList.BackgroundColor3 = Color3.fromRGB(10, 10, 10)
+cmdList.BorderSizePixel = 0
+cmdList.Position = UDim2.new(0, 16, 0, 53)
+cmdList.Selectable = false
+cmdList.Size = UDim2.new(0, 540, 0, 187)
+cmdList.AutomaticCanvasSize = Enum.AutomaticSize.Y
+cmdList.CanvasSize = UDim2.new(0, 0, 0, 0)
+cmdList.ScrollingDirection = Enum.ScrollingDirection.Y
+cmdList.ScrollBarImageColor3 = utils.theme.accent
+cmdList.ScrollBarThickness = 2
+
+cmdListStroke.Color = Color3.fromRGB(32, 32, 32)
+cmdListStroke.Parent = cmdList
+
+cmdListCorner.CornerRadius = UDim.new(0, 7)
+cmdListCorner.Parent = cmdList
+
+cmdListLayout.Parent = cmdList
+cmdListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+cmdListLayout.Padding = UDim.new(0, 4)
+
+cmdListPadding.Parent = cmdList
+cmdListPadding.PaddingTop = UDim.new(0, 6)
+cmdListPadding.PaddingBottom = UDim.new(0, 6)
+cmdListPadding.PaddingLeft = UDim.new(0, 6)
+cmdListPadding.PaddingRight = UDim.new(0, 8)
+
+CTabHolder.Name = "CTabHolder"
+CTabHolder.Parent = Menu
+CTabHolder.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+CTabHolder.BorderSizePixel = 0
+CTabHolder.Position = UDim2.new(0, 0, 0, 37)
+CTabHolder.Size = UDim2.new(0, 571, 0, 246)
+CTabHolder.Visible = false
+
+scripts_searchbar.Name = "scripts_searchbar"
+scripts_searchbar.Parent = CTabHolder
+scripts_searchbar.BackgroundColor3 = Color3.fromRGB(6, 6, 6)
+scripts_searchbar.BorderSizePixel = 0
+scripts_searchbar.Position = UDim2.new(0, 41, 0, 181)
+scripts_searchbar.Size = UDim2.new(0, 489, 0, 30)
+scripts_searchbar.ZIndex = 2
+
+uistroke.Color = Color3.fromRGB(26, 26, 26)
+uistroke.Thickness = 2
+uistroke.Parent = scripts_searchbar
+
+uicorner.CornerRadius = UDim.new(0, 13)
+uicorner.Parent = scripts_searchbar
+
+glowshadow.Name = "glowshadow"
+glowshadow.Parent = scripts_searchbar
+glowshadow.BackgroundColor3 = Color3.fromRGB(54, 54, 54)
+glowshadow.BackgroundTransparency = 1.000
+glowshadow.BorderSizePixel = 0
+glowshadow.Position = UDim2.new(0, 414, 0, -35)
+glowshadow.Size = UDim2.new(0, 110, 0, 100)
+glowshadow.Image = "http://www.roblox.com/asset/?id=18396474583"
+glowshadow.ZIndex = 2
+
+searchBtn.Name = "searchBtn"
+searchBtn.Parent = scripts_searchbar
+searchBtn.Active = false
+searchBtn.BackgroundColor3 = utils.theme.accent
+searchBtn.BorderSizePixel = 0
+searchBtn.Position = UDim2.new(0, 454, 0, 0)
+searchBtn.Selectable = false
+searchBtn.Size = UDim2.new(0, 35, 0, 30)
+searchBtn.AutoButtonColor = false
+searchBtn.ImageTransparency = 1.000
+searchBtn.ZIndex = 2
+
+searchicon.Name = "searchicon"
+searchicon.Parent = searchBtn
+searchicon.BackgroundTransparency = 1.000
+searchicon.BorderSizePixel = 0
+searchicon.Position = UDim2.new(0, 10, 0, 7)
+searchicon.Size = UDim2.new(0, 16, 0, 16)
+searchicon.Image = "http://www.roblox.com/asset/?id=18396531333"
+searchicon.ZIndex = 2
+searchicon.ImageColor3 = Color3.fromRGB(0, 0, 0)
+
+uicorner_2.CornerRadius = UDim.new(0, 13)
+uicorner_2.Parent = searchBtn
+
+searcherBox.Parent = scripts_searchbar
+searcherBox.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+searcherBox.BackgroundTransparency = 1.000
+searcherBox.BorderColor3 = Color3.fromRGB(0, 0, 0)
+searcherBox.BorderSizePixel = 0
+searcherBox.ClipsDescendants = true
+searcherBox.Position = UDim2.new(0.0199999996, 0, 0, 0)
+searcherBox.Size = UDim2.new(0.901840508, 0, 1, 0)
+searcherBox.ClearTextOnFocus = false
+searcherBox.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal) 
+searcherBox.PlaceholderColor3 = Color3.fromRGB(79, 79, 79)
+searcherBox.PlaceholderText = "Search for scripts..."
+searcherBox.Text = ""
+searcherBox.TextColor3 = Color3.fromRGB(255, 255, 255)
+searcherBox.TextSize = 13.000
+searcherBox.TextXAlignment = Enum.TextXAlignment.Left
+searcherBox.ZIndex = 2
+
+scriptsHolder.Name = "scriptsHolder"
+scriptsHolder.Parent = CTabHolder
+scriptsHolder.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+scriptsHolder.BorderSizePixel = 0
+scriptsHolder.Position = UDim2.new(0, 10, 0, 11)
+scriptsHolder.Selectable = false
+scriptsHolder.Size = UDim2.new(0, 551, 0, 223)
+scriptsHolder.ZIndex = 1
+scriptsHolder.AutomaticCanvasSize = Enum.AutomaticSize.Y
+scriptsHolder.CanvasSize = UDim2.new(0, 0, 0, 0)
+scriptsHolder.ScrollingDirection = Enum.ScrollingDirection.Y
+scriptsHolder.ScrollBarImageColor3 = utils.theme.accent
+scriptsHolder.ScrollBarThickness = 2
+
+scriptsfolder.Name = "Scripts Folder"
+scriptsfolder.Parent = scriptsHolder
+
+UIGridLayout.Parent = scriptsfolder
+UIGridLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIGridLayout.CellSize = UDim2.new(0, 173, 0, 58)
+
+cloudscriptBG.Name = "cloudscriptBG"
+cloudscriptBG.Parent = scriptsfolder
+cloudscriptBG.BackgroundTransparency = 1.000
+cloudscriptBG.BorderSizePixel = 0
+cloudscriptBG.Position = UDim2.new(0, 12, 0, 11)
+cloudscriptBG.Size = UDim2.new(0, 173, 0, 58)
+cloudscriptBG.ScaleType = Enum.ScaleType.Crop
+cloudscriptBG.Image = "http://www.roblox.com/asset/?id=18412199751"
+
+darkshadow.Name = "darkshadow"
+darkshadow.Parent = cloudscriptBG
+darkshadow.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+darkshadow.BorderSizePixel = 0
+darkshadow.Position = UDim2.new(0, 0, 0, 14)
+darkshadow.Size = UDim2.new(0, 173, 0, 44)
+
+cloudDesc.Name = "cloudDesc"
+cloudDesc.Parent = darkshadow
+cloudDesc.BackgroundTransparency = 1.000
+cloudDesc.BorderSizePixel = 0
+cloudDesc.Position = UDim2.new(0, 8, 0, 22)
+cloudDesc.Size = UDim2.new(0, 112, 0, 18)
+cloudDesc.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.SemiBold, Enum.FontStyle.Normal) 
+cloudDesc.Text = "Script description, anything goes here"
+cloudDesc.TextColor3 = Color3.fromRGB(144, 144, 144)
+cloudDesc.TextSize = 8
+cloudDesc.TextTruncate = Enum.TextTruncate.AtEnd
+cloudDesc.TextXAlignment = Enum.TextXAlignment.Left
+cloudDesc.TextYAlignment = Enum.TextYAlignment.Top
+
+cloudTitle.Name = "cloudTitle"
+cloudTitle.Parent = darkshadow
+cloudTitle.BackgroundTransparency = 1.000
+cloudTitle.BorderSizePixel = 0
+cloudTitle.Position = UDim2.new(0, 8, 0, 11)
+cloudTitle.Size = UDim2.new(0, 133, 0, 11)
+cloudTitle.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal) 
+cloudTitle.Text = "Script Title | Type"
+cloudTitle.TextTruncate = Enum.TextTruncate.AtEnd
+cloudTitle.TextColor3 = Color3.fromRGB(218, 218, 218)
+cloudTitle.TextSize = 11
+cloudTitle.TextXAlignment = Enum.TextXAlignment.Left
+cloudTitle.TextYAlignment = Enum.TextYAlignment.Top
+
+uigradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))}
+uigradient.Rotation = 274.9100036621094
+uigradient.Transparency = NumberSequence.new{NumberSequenceKeypoint.new(0.00, 0.00), NumberSequenceKeypoint.new(1.00, 1.00)}
+uigradient.Parent = darkshadow
+
+cloudExecute.Name = "cloudExecute"
+cloudExecute.Parent = darkshadow
+cloudExecute.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+cloudExecute.BorderSizePixel = 0
+cloudExecute.Position = UDim2.new(0, 153, 0, 23)
+cloudExecute.Selectable = false
+cloudExecute.Size = UDim2.new(0, 17, 0, 16)
+cloudExecute.AutoButtonColor = false
+cloudExecute.ImageTransparency = 1.000
+
+cloudExecIcon.Name = "cloudExecIcon"
+cloudExecIcon.Parent = cloudExecute
+cloudExecIcon.BackgroundTransparency = 1.000
+cloudExecIcon.BorderSizePixel = 0
+cloudExecIcon.Position = UDim2.new(0, 2, 0, 2)
+cloudExecIcon.Size = UDim2.new(0, 12, 0, 12)
+cloudExecIcon.Image = "http://www.roblox.com/asset/?id=18396342552"
+
+uicorner_3.CornerRadius = UDim.new(0, 3)
+uicorner_3.Parent = cloudExecute
+
+verifiedFrame.Name = "verifiedFrame"
+verifiedFrame.Parent = cloudscriptBG
+verifiedFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+verifiedFrame.BorderSizePixel = 0
+verifiedFrame.Position = UDim2.new(0, 6, 0, 4)
+verifiedFrame.Size = UDim2.new(0, 46, 0, 11)
+verifiedFrame.Visible = false 
+
+verifiedIcon.Name = "verifiedIcon"
+verifiedIcon.Parent = verifiedFrame
+verifiedIcon.BackgroundTransparency = 1.000
+verifiedIcon.BorderSizePixel = 0
+verifiedIcon.Position = UDim2.new(0, 4, 0, 2)
+verifiedIcon.Size = UDim2.new(0, 8, 0, 7)
+verifiedIcon.Image = "http://www.roblox.com/asset/?id=18396302425"
+
+verifiedLabel.Name = "verifiedLabel"
+verifiedLabel.Parent = verifiedFrame
+verifiedLabel.BackgroundTransparency = 1.000
+verifiedLabel.BorderSizePixel = 0
+verifiedLabel.Position = UDim2.new(0, 14, 0.06, 1)
+verifiedLabel.Size = UDim2.new(0, 29, 0, 8)
+verifiedLabel.FontFace = Font.new("rbxassetid://11702779409", Enum.FontWeight.SemiBold, Enum.FontStyle.Normal) 
+verifiedLabel.Text = "VERIFIED"
+verifiedLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+verifiedLabel.TextSize = 8
+
+uicorner_4.CornerRadius = UDim.new(0, 5)
+uicorner_4.Parent = verifiedFrame
+
+uicorner_5.CornerRadius = UDim.new(0, 4)
+uicorner_5.Parent = cloudscriptBG
+
+uicorner_6.CornerRadius = UDim.new(0, 5)
+uicorner_6.Parent = scriptsHolder
+
+scriptsPadding.Name = "scriptsPadding"
+scriptsPadding.Parent = scriptsHolder
+scriptsPadding.PaddingLeft = UDim.new(0, 10)
+
+
+-- open/close state lives on utils (the main chunk has no free local slots).
+-- The old code hid the bubble after Completed:Wait(), so an open followed by a quick close hid the bubble
+-- AFTER the close had shown it and the whole UI was gone. Now the hide only happens if the menu is still open.
+utils.setMenuOpen = function(open)
+if utils.toggleTween then
+utils.toggleTween:Cancel()
+utils.toggleTween = nil
+end
+local goal = open and 1 or 0
+local backGoal = open and 1 or 0.5
+local tw = tweenService:Create(utils.MainToggle, TweenInfo.new(0.3, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {BackgroundTransparency = backGoal, ImageTransparency = goal})
+utils.toggleTween = tw
+if open then
+Menu.Visible = true
+tw.Completed:Connect(function()
+if utils.toggleTween == tw and Menu.Visible then
+utils.MainToggle.Visible = false
+end
+end)
+else
+Menu.Visible = false
+utils.MainToggle.Visible = true
+end
+tw:Play()
+end
+
+utils.MainToggle.MouseButton1Click:Connect(function()
+utils.setMenuOpen(true)
+end)
+
+CTCzone.MouseButton1Click:Connect(function()
+utils.setMenuOpen(false)
+end)
+
+-- self heal: menu closed and bubble hidden means the UI would be unreachable
+task.spawn(function()
+while SodiumWareiOS.Parent do
+task.wait(0.5)
+if not Menu.Visible and not utils.MainToggle.Visible then
+utils.MainToggle.BackgroundTransparency = 0.5
+utils.MainToggle.ImageTransparency = 0
+utils.MainToggle.Visible = true
+end
+end
+end)
+
+builtinRun.MouseButton1Click:Connect(function()
+task.spawn(function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+end)
+end) 
+
+---------- [] Position saver [] ----------
+
+-- ported from the old akadmin POSSAVER; same positions_<PlaceId>.json files, so old saves still load
+do
+utils.openPosSaver = function(onClose)
+	local theme = utils.theme
+	local http = game:GetService("HttpService")
+	local input = game:GetService("UserInputService")
+	local lp = game:GetService("Players").LocalPlayer
+	local fileName = "positions_" .. game.PlaceId .. ".json"
+	local white = Color3.fromRGB(245, 245, 245)
+
+	local gui = Instance.new("ScreenGui")
+	gui.Name = "SodiumWare PosSaver"
+	gui.ResetOnSpawn = false
+	gui.Parent = gethui()
+
+	local function make(class, props, parent, radius)
+		local inst = Instance.new(class)
+		if inst:IsA("GuiObject") then
+			inst.BorderSizePixel = 0
+		end
+		for k, v in pairs(props) do
+			inst[k] = v
+		end
+		inst.Parent = parent
+		if radius then
+			local c = Instance.new("UICorner")
+			c.CornerRadius = UDim.new(0, radius)
+			c.Parent = inst
+		end
+		return inst
+	end
+
+	local function text(class, value, size, pos, props, parent, radius)
+		local all = {Text = value, Size = size, Position = pos, TextColor3 = white, TextSize = 12,
+			Font = Enum.Font.GothamBold, BackgroundColor3 = theme.button, TextTruncate = Enum.TextTruncate.AtEnd,
+			BackgroundTransparency = class == "TextLabel" and 1 or 0}
+		for k, v in pairs(props or {}) do
+			all[k] = v
+		end
+		return make(class, all, parent, radius)
+	end
+
+	local frame = make("Frame", {Size = UDim2.new(0, 280, 0, 300), Position = UDim2.new(0.5, -140, 0.5, -150),
+		BackgroundColor3 = Color3.fromRGB(11, 11, 11), BackgroundTransparency = 0.22, Active = true, ClipsDescendants = true}, gui, 10)
+	make("UIStroke", {Color = Color3.fromRGB(60, 60, 60)}, frame)
+
+	local header = make("Frame", {Size = UDim2.new(1, 0, 0, 34), BackgroundTransparency = 1, Active = true}, frame)
+	make("ImageLabel", {Size = UDim2.new(0, 20, 0, 20), Position = UDim2.new(0, 9, 0, 7),
+		BackgroundTransparency = 1, Image = utils.logo}, header)
+	text("TextLabel", "Position Saver", UDim2.new(1, -100, 1, 0), UDim2.new(0, 36, 0, 0),
+		{TextXAlignment = Enum.TextXAlignment.Left, TextSize = 13}, header)
+	local minimize = text("TextButton", "-", UDim2.new(0, 24, 0, 22), UDim2.new(1, -56, 0, 6), nil, header, 6)
+	local close = text("TextButton", "X", UDim2.new(0, 24, 0, 22), UDim2.new(1, -29, 0, 6), nil, header, 6)
+
+	local body = make("Frame", {Size = UDim2.new(1, -16, 1, -42), Position = UDim2.new(0, 8, 0, 36),
+		BackgroundTransparency = 1}, frame)
+	local list = make("ScrollingFrame", {Size = UDim2.new(1, 0, 1, -66), BackgroundTransparency = 1,
+		ScrollBarThickness = 3, ScrollBarImageColor3 = white, CanvasSize = UDim2.new(),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y}, body)
+	make("UIListLayout", {Padding = UDim.new(0, 5), SortOrder = Enum.SortOrder.LayoutOrder}, list)
+	local nameBox = text("TextBox", "", UDim2.new(1, 0, 0, 28), UDim2.new(0, 0, 1, -62),
+		{PlaceholderText = "Position name...", ClearTextOnFocus = false, Font = Enum.Font.Gotham}, body, 6)
+	local save = text("TextButton", "SAVE POSITION", UDim2.new(1, 0, 0, 30), UDim2.new(0, 0, 1, -30),
+		{BackgroundColor3 = white, TextColor3 = Color3.fromRGB(10, 10, 10)}, body, 6)
+
+	local function notify(message)
+		nameBox.Text = ""
+		nameBox.PlaceholderText = message
+	end
+
+	-- returns nil when the file exists but cannot be read, so it is never overwritten
+	local function load()
+		if not isfile(fileName) then
+			return {}
+		end
+		local ok, data = pcall(function()
+			return http:JSONDecode(readfile(fileName))
+		end)
+		if ok and type(data) == "table" then
+			return data
+		end
+	end
+
+	local function write(data)
+		return (pcall(function()
+			writefile(fileName, http:JSONEncode(data))
+		end))
+	end
+
+	local function rootPart()
+		return lp.Character and lp.Character:FindFirstChild("HumanoidRootPart")
+	end
+
+	local refresh
+	local function addRow(index, entry)
+		local ps = type(entry) == "table" and entry.ps
+		if type(ps) ~= "table" or type(ps.X) ~= "number" or type(ps.Y) ~= "number" or type(ps.Z) ~= "number" then
+			return
+		end
+		local row = make("Frame", {Size = UDim2.new(1, -6, 0, 54), BackgroundColor3 = theme.row, BackgroundTransparency = 0.35, LayoutOrder = index}, list, 8)
+		make("ImageLabel", {Size = UDim2.new(0, 40, 0, 40), Position = UDim2.new(0, 7, 0, 7), BackgroundColor3 = theme.button,
+			Image = "rbxthumb://type=Asset&id=" .. tostring(entry.gi or game.PlaceId) .. "&w=150&h=150"}, row, 6)
+		text("TextLabel", tostring(entry.nm), UDim2.new(1, -110, 0, 20), UDim2.new(0, 55, 0, 8),
+			{TextXAlignment = Enum.TextXAlignment.Left}, row)
+		text("TextLabel", tostring(entry.gn or ""), UDim2.new(1, -110, 0, 16), UDim2.new(0, 55, 0, 28),
+			{TextXAlignment = Enum.TextXAlignment.Left, TextSize = 10, Font = Enum.Font.Gotham, TextColor3 = theme.idleText}, row)
+		local tp = text("TextButton", "TP", UDim2.new(0, 44, 0, 20), UDim2.new(1, -50, 0, 6), {TextSize = 10}, row, 5)
+		local del = text("TextButton", "DEL", UDim2.new(0, 44, 0, 20), UDim2.new(1, -50, 0, 29), {TextSize = 10}, row, 5)
+
+		tp.MouseButton1Click:Connect(function()
+			local root = rootPart()
+			if root then
+				root.CFrame = CFrame.new(ps.X, ps.Y, ps.Z)
+				root.AssemblyLinearVelocity = Vector3.zero
+				tp.BackgroundColor3 = theme.on
+				task.delay(0.4, function()
+					tp.BackgroundColor3 = theme.button
+				end)
+			end
+		end)
+		del.MouseButton1Click:Connect(function()
+			local data = load()
+			if data and data[index] then
+				table.remove(data, index)
+				if write(data) then
+					refresh()
+				else
+					notify("Could not write the save file")
+				end
+			end
+		end)
+	end
+
+	function refresh()
+		for _, child in ipairs(list:GetChildren()) do
+			if child:IsA("Frame") then
+				child:Destroy()
+			end
+		end
+		local data = load()
+		if not data then
+			notify("Save file is unreadable, left untouched")
+			return
+		end
+		for index, entry in ipairs(data) do
+			addRow(index, entry)
+		end
+	end
+
+	save.MouseButton1Click:Connect(function()
+		local root, name = rootPart(), nameBox.Text
+		if not root or not name:match("%S") then
+			notify("Type a name first")
+			return
+		end
+		local p = root.Position
+		local ok, info = pcall(function()
+			return game:GetService("MarketplaceService"):GetProductInfo(game.PlaceId)
+		end)
+		local data = load()
+		if not data then
+			notify("Save file is unreadable, left untouched")
+			return
+		end
+		table.insert(data, {nm = name, gn = ok and info.Name or "Unknown game",
+			ps = {X = p.X, Y = p.Y, Z = p.Z}, gi = game.PlaceId, gm = game.PlaceId})
+		if write(data) then
+			notify("Position name...")
+			refresh()
+		else
+			notify("Could not write the save file")
+		end
+	end)
+
+	local minimized = false
+	minimize.MouseButton1Click:Connect(function()
+		minimized = not minimized
+		body.Visible = not minimized
+		frame.Size = UDim2.new(0, 280, 0, minimized and 34 or 300)
+	end)
+	close.MouseButton1Click:Connect(onClose)
+
+	local dragInput, dragStart, startPos
+	header.InputBegan:Connect(function(i)
+		if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
+			dragInput, dragStart, startPos = i, i.Position, frame.Position
+		end
+	end)
+	local moved = input.InputChanged:Connect(function(i)
+		if dragInput and (i == dragInput or i.UserInputType == Enum.UserInputType.MouseMovement) then
+			local d = i.Position - dragStart
+			frame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + d.X, startPos.Y.Scale, startPos.Y.Offset + d.Y)
+		end
+	end)
+	local ended = input.InputEnded:Connect(function(i)
+		if i == dragInput or i.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragInput = nil
+		end
+	end)
+	gui.Destroying:Connect(function()
+		moved:Disconnect()
+		ended:Disconnect()
+	end)
+
+	refresh()
+	if utils.popIn then
+		utils.popIn(frame)
+	end
+	return gui
+end
+end
+
+---------- [] Admin commands (FE only, all client side) [] ----------
+
+-- own function = own 200-register budget (the main chunk is nearly full of UI locals)
+do
+local function buildAdmin()
+	local Players = cloneref(game:GetService("Players"))
+	local RunService = cloneref(game:GetService("RunService"))
+	local UserInputService = cloneref(game:GetService("UserInputService"))
+	local Lighting = cloneref(game:GetService("Lighting"))
+	local Workspace = cloneref(game:GetService("Workspace"))
+	local lp = playersService
+
+	---------- helpers ----------
+
+	local function getHum()
+		local c = lp.Character
+		return c and c:FindFirstChildOfClass("Humanoid")
+	end
+
+	local function getRoot()
+		local c = lp.Character
+		return c and c:FindFirstChild("HumanoidRootPart")
+	end
+
+	local function needHum()
+		local h = getHum()
+		if not h then
+			error("no humanoid (character not loaded)", 0)
+		end
+		return h
+	end
+
+	local function needRoot()
+		local r = getRoot()
+		if not r then
+			error("no HumanoidRootPart (character not loaded)", 0)
+		end
+		return r
+	end
+
+	local function num(arg, usage, default)
+		if arg == nil then
+			if default ~= nil then
+				return default
+			end
+			error("usage: " .. usage, 0)
+		end
+		local n = tonumber(arg)
+		if not n or n ~= n or math.abs(n) == math.huge then
+			error("'" .. tostring(arg) .. "' is not a number, usage: " .. usage, 0)
+		end
+		return n
+	end
+
+	local function findPlayer(query)
+		query = query:lower()
+		local exact, prefix, partial
+		for _, p in ipairs(Players:GetPlayers()) do
+			if p ~= lp then
+				local n, d = p.Name:lower(), p.DisplayName:lower()
+				if n == query or d == query then
+					exact = exact or p
+				elseif n:sub(1, #query) == query or d:sub(1, #query) == query then
+					prefix = prefix or p
+				elseif n:find(query, 1, true) or d:find(query, 1, true) then
+					partial = partial or p
+				end
+			end
+		end
+		return exact or prefix or partial
+	end
+
+	-- one Heartbeat connection that can be replaced and stopped
+	local function loopHolder()
+		local conn
+		local function stop()
+			if conn then
+				conn:Disconnect()
+				conn = nil
+			end
+		end
+		local function start(fn)
+			stop()
+			conn = RunService.Heartbeat:Connect(fn)
+		end
+		return start, stop
+	end
+
+	-- keeps properties the game may reset (WalkSpeed, JumpPower, HipHeight, Gravity, FieldOfView) forced to our values.
+	-- The target is resolved again every frame, so a respawn (new Humanoid) is picked up on its first frame
+	-- and the toggle stays active after you die. Original values are saved per target and restored on off.
+	local function makeLock(resolve, propsOf)
+		local st = {}
+
+		local function apply()
+			local want = st.want
+			local t = want and resolve()
+			if not t then
+				return
+			end
+			if t ~= st.target then
+				st.target = t
+				st.orig = {}
+				for k in pairs(want) do
+					st.orig[k] = t[k]
+				end
+			end
+			for k, v in pairs(want) do
+				if t[k] ~= v then
+					t[k] = v
+				end
+			end
+		end
+
+		local function drop()
+			for _, c in ipairs(st.conns or {}) do
+				c:Disconnect()
+			end
+			st.conns = nil
+		end
+
+		local function on(cfg)
+			drop()
+			st.want, st.target, st.orig = propsOf(cfg), nil, nil
+			st.conns = {RunService.Stepped:Connect(apply), RunService.Heartbeat:Connect(apply)}
+			apply()
+		end
+
+		local function off()
+			drop()
+			local t, orig = st.target, st.orig
+			st.want, st.target, st.orig = nil, nil, nil
+			if t and orig then
+				pcall(function()
+					for k, v in pairs(orig) do
+						t[k] = v
+					end
+				end)
+			end
+		end
+
+		return on, off
+	end
+
+	local function lockDef(def, resolve, propsOf)
+		local on, off = makeLock(resolve, propsOf)
+		def.kind = "toggle"
+		def.on = function(cfg)
+			on(cfg)
+			return def.name .. " on, " .. tostring(cfg.value)
+		end
+		def.off = off
+		return def
+	end
+
+	---------- fly ----------
+	-- Normal:   BodyVelocity + BodyGyro + PlatformStand
+	-- CFrame:   moves the root by CFrame every frame, velocity zeroed, no instances created
+	-- Velocity: sets AssemblyLinearVelocity every frame, gravity compensated, no instances created
+	-- Dynamic:  velocity flight with acceleration ramp and small speed noise instead of a constant speed
+
+	local fly = {conn = nil, bv = nil, bg = nil, vel = nil}
+
+	local function stopFly()
+		if fly.conn then
+			fly.conn:Disconnect()
+			fly.conn = nil
+		end
+		if fly.bv then
+			fly.bv:Destroy()
+			fly.bv = nil
+		end
+		if fly.bg then
+			fly.bg:Destroy()
+			fly.bg = nil
+		end
+		fly.vel = nil
+		local h = getHum()
+		if h then
+			h.PlatformStand = false
+		end
+	end
+
+	-- world space direction from the move stick / keys and the camera, E up and Q down
+	local function flyDirection(h)
+		local cam = Workspace.CurrentCamera
+		if not cam then
+			return Vector3.zero
+		end
+		local look, right = cam.CFrame.LookVector, cam.CFrame.RightVector
+		local flatLook = Vector3.new(look.X, 0, look.Z)
+		local flatRight = Vector3.new(right.X, 0, right.Z)
+		local move = h.MoveDirection
+		local vel = Vector3.zero
+
+		if move.Magnitude > 0 then
+			local f = flatLook.Magnitude > 0.01 and move:Dot(flatLook.Unit) or 0
+			local r = flatRight.Magnitude > 0.01 and move:Dot(flatRight.Unit) or 0
+			vel = look * f + right * r
+		end
+		if UserInputService:IsKeyDown(Enum.KeyCode.E) then
+			vel += Vector3.yAxis
+		end
+		if UserInputService:IsKeyDown(Enum.KeyCode.Q) then
+			vel -= Vector3.yAxis
+		end
+		return vel
+	end
+
+	local function startFly(speed, mode)
+		stopFly()
+		local hum, root = needHum(), needRoot()
+
+		if mode == "Normal" then
+			local bv = Instance.new("BodyVelocity")
+			bv.Name = "SW_FlyVel"
+			bv.MaxForce = Vector3.new(1e9, 1e9, 1e9)
+			bv.Velocity = Vector3.zero
+			bv.Parent = root
+
+			local bg = Instance.new("BodyGyro")
+			bg.Name = "SW_FlyGyro"
+			bg.MaxTorque = Vector3.new(1e9, 1e9, 1e9)
+			bg.P = 9e4
+			bg.CFrame = root.CFrame
+			bg.Parent = root
+
+			fly.bv, fly.bg = bv, bg
+			hum.PlatformStand = true
+
+			fly.conn = RunService.Heartbeat:Connect(function()
+				local cam = Workspace.CurrentCamera
+				local h = getHum()
+				if not cam or not h or not root.Parent or bv.Parent ~= root then
+					stopFly()
+					return
+				end
+				bv.Velocity = flyDirection(h) * speed
+				bg.CFrame = cam.CFrame
+				h.PlatformStand = true
+			end)
+			return
+		end
+
+		fly.vel = Vector3.zero
+		fly.conn = RunService.Heartbeat:Connect(function(dt)
+			local h, r = getHum(), getRoot()
+			if not h or not r or h.Health <= 0 then
+				return
+			end
+			local dir = flyDirection(h)
+			if dir.Magnitude > 1 then
+				dir = dir.Unit
+			end
+			local antiGravity = Vector3.new(0, Workspace.Gravity * dt, 0)
+			if mode == "CFrame" then
+				r.CFrame = r.CFrame + dir * speed * dt
+				r.AssemblyLinearVelocity = Vector3.zero
+			elseif mode == "Velocity" then
+				r.AssemblyLinearVelocity = dir * speed + antiGravity
+			else
+				fly.vel = fly.vel:Lerp(dir * speed, math.min(dt * 5, 1))
+				local noise = 1 + (math.random() - 0.5) * 0.04
+				r.AssemblyLinearVelocity = fly.vel * noise + antiGravity
+			end
+		end)
+	end
+
+	---------- bhop ----------
+
+	local bhopConn
+
+	local function stopBhop()
+		if bhopConn then
+			bhopConn:Disconnect()
+			bhopConn = nil
+		end
+	end
+
+	---------- noclip ----------
+
+	local noclipConn, noclipAdded, noclipChar
+	local noclipParts = {} -- part -> CanCollide before noclip
+
+	local function noclipWatch(p)
+		if p:IsA("BasePart") and noclipParts[p] == nil then
+			noclipParts[p] = p.CanCollide
+		end
+	end
+
+	local function noclipRelease()
+		if noclipAdded then
+			noclipAdded:Disconnect()
+			noclipAdded = nil
+		end
+		for p, was in pairs(noclipParts) do
+			if p.Parent then
+				p.CanCollide = was
+			end
+		end
+		table.clear(noclipParts)
+		noclipChar = nil
+	end
+
+	local function stopNoclip()
+		if noclipConn then
+			noclipConn:Disconnect()
+			noclipConn = nil
+		end
+		noclipRelease()
+	end
+
+	local function startNoclip()
+		stopNoclip()
+		noclipConn = RunService.Stepped:Connect(function()
+			local c = lp.Character
+			if c ~= noclipChar then
+				noclipRelease()
+				if not c then
+					return
+				end
+				noclipChar = c
+				for _, p in ipairs(c:GetDescendants()) do
+					noclipWatch(p)
+				end
+				noclipAdded = c.DescendantAdded:Connect(noclipWatch)
+			end
+			for p in pairs(noclipParts) do
+				if p.CanCollide then
+					p.CanCollide = false
+				end
+			end
+		end)
+	end
+
+	---------- infinite jump ----------
+
+	local infJumpConn
+
+	local function stopInfJump()
+		if infJumpConn then
+			infJumpConn:Disconnect()
+			infJumpConn = nil
+		end
+	end
+
+	---------- spin ----------
+
+	local function stopSpin()
+		local r = getRoot()
+		if r then
+			local s = r:FindFirstChild("SW_Spin")
+			if s then
+				s:Destroy()
+			end
+		end
+	end
+
+	---------- fullbright ----------
+
+	local fbOrig
+
+	---------- command table ----------
+	-- kind = "toggle": on(cfg) / off(), cfg holds the current setting values, argKey names the setting a typed number overrides
+	-- perChar = true: the toggle is switched off and on again after every respawn (the game destroys what it created)
+	-- kind missing = one-shot action with run(args)
+
+	-- walkspeed: Normal holds the Humanoid property, CFrame / Velocity / Dynamic leave it alone
+	local function wsDef()
+		local lockOn, lockOff = makeLock(getHum, function(cfg)
+			return {WalkSpeed = cfg.value}
+		end)
+		local loop, stop = loopHolder()
+		local function off()
+			lockOff()
+			stop()
+		end
+		return {
+			name = "walkspeed", alias = {"ws", "speed"}, args = "[n] [mode]", kind = "toggle", argKey = "value",
+			desc = "Looped WalkSpeed, stays on after you die. Gear: value + mode.",
+			settings = {
+				{key = "value", label = "WalkSpeed", default = 50, min = 0, max = 1000},
+				{key = "mode", label = "Mode", type = "choice", options = {"CFrame", "Normal", "Velocity", "Dynamic"}, default = "Normal"},
+			},
+			on = function(cfg)
+				off()
+				local want, mode = cfg.value, cfg.mode
+				if mode == "Normal" then
+					lockOn(cfg)
+				else
+					loop(function(dt)
+						local h, r = getHum(), getRoot()
+						if not h or not r or h.Health <= 0 or h.Sit then
+							return
+						end
+						local dir = h.MoveDirection
+						if dir.Magnitude < 0.01 then
+							return
+						end
+						if mode == "CFrame" then
+							local extra = math.max(want - h.WalkSpeed, 0)
+							r.CFrame = r.CFrame + dir * extra * dt
+						elseif mode == "Dynamic" then
+							local v = r.AssemblyLinearVelocity
+							local goal = dir * want * (1 + (math.random() - 0.5) * 0.04)
+							local flat = Vector3.new(v.X, 0, v.Z):Lerp(goal, math.min(dt * 8, 1))
+							r.AssemblyLinearVelocity = Vector3.new(flat.X, v.Y, flat.Z)
+						else
+							local v = r.AssemblyLinearVelocity
+							r.AssemblyLinearVelocity = Vector3.new(dir.X * want, v.Y, dir.Z * want)
+						end
+					end)
+				end
+				return "walkspeed on, " .. want .. ", " .. mode
+			end,
+			off = off,
+		}
+	end
+
+	-- jumppower: Normal holds the Humanoid property.
+	-- CFrame adds an extra lift arc through CFrame when a jump starts, Dynamic leaves every property alone
+	-- and gives the jump one upward velocity impulse of about JumpPower (+-3%) at the moment it starts.
+	local function jpDef()
+		local lockOn, lockOff = makeLock(getHum, function(cfg)
+			return {UseJumpPower = true, JumpPower = cfg.value}
+		end)
+		local loop, stop = loopHolder()
+		local stateConn
+		local function off()
+			lockOff()
+			stop()
+			if stateConn then
+				stateConn:Disconnect()
+				stateConn = nil
+			end
+		end
+		return {
+			name = "jumppower", alias = {"jp"}, args = "[n] [mode]", kind = "toggle", argKey = "value",
+			desc = "Looped JumpPower, stays on after you die. Gear: value + mode.",
+			settings = {
+				{key = "value", label = "JumpPower", default = 100, min = 0, max = 1000},
+				{key = "mode", label = "Mode", type = "choice", options = {"CFrame", "Normal", "Dynamic"}, default = "Normal"},
+			},
+			on = function(cfg)
+				off()
+				local want, mode = cfg.value, cfg.mode
+				if mode == "Normal" then
+					lockOn(cfg)
+				else
+					local lastHum, pending, arc
+					loop(function(dt)
+						local h, r = getHum(), getRoot()
+						if not h or not r then
+							return
+						end
+						if h ~= lastHum then
+							-- new Humanoid after a respawn: watch its jump state
+							if stateConn then
+								stateConn:Disconnect()
+							end
+							lastHum, pending, arc = h, false, nil
+							stateConn = h.StateChanged:Connect(function(_, new)
+								if new == Enum.HumanoidStateType.Jumping then
+									pending = true
+								end
+							end)
+						end
+						if h.Health <= 0 then
+							pending, arc = false, nil
+							return
+						end
+						if pending then
+							pending = false
+							if mode == "Dynamic" then
+								local power = want * (1 + (math.random() - 0.5) * 0.06)
+								local v = r.AssemblyLinearVelocity
+								if power > v.Y then
+									r.AssemblyLinearVelocity = Vector3.new(v.X, power, v.Z)
+								end
+							else
+								local gp = h.UseJumpPower and h.JumpPower or math.sqrt(2 * Workspace.Gravity * h.JumpHeight)
+								arc = math.sqrt(math.max(want * want - gp * gp, 0))
+								if arc <= 0 then
+									arc = nil
+								end
+							end
+						end
+						if arc then
+							r.CFrame = r.CFrame + Vector3.new(0, arc * dt, 0)
+							arc -= Workspace.Gravity * dt
+							if arc <= 0 then
+								arc = nil
+							end
+						end
+					end)
+				end
+				return "jumppower on, " .. want .. ", " .. mode
+			end,
+			off = off,
+		}
+	end
+
+	local defs = {
+		{
+			name = "fly", args = "[speed] [mode]", kind = "toggle", perChar = true, argKey = "speed",
+			desc = "Fly with the move stick and camera. E up, Q down. Gear: speed + mode.",
+			settings = {
+				{key = "speed", label = "Fly speed", default = 50, min = 1, max = 500},
+				{key = "mode", label = "Mode", type = "choice", options = {"CFrame", "Normal", "Velocity", "Dynamic"}, default = "Normal"},
+			},
+			on = function(cfg)
+				startFly(cfg.speed, cfg.mode)
+				return "fly on, " .. cfg.speed .. ", " .. cfg.mode
+			end,
+			off = function()
+				stopFly()
+			end,
+		},
+		{
+			name = "bhop", kind = "toggle",
+			desc = "Auto jump while you are moving on the ground.",
+			on = function()
+				stopBhop()
+				bhopConn = RunService.Heartbeat:Connect(function()
+					local h = getHum()
+					if h and h.MoveDirection.Magnitude > 0 and h.FloorMaterial ~= Enum.Material.Air then
+						h.Jump = true
+					end
+				end)
+				return "bhop on"
+			end,
+			off = function()
+				stopBhop()
+			end,
+		},
+		{
+			name = "noclip", kind = "toggle", offAlias = {"clip"},
+			desc = "Walk through walls.",
+			on = function()
+				startNoclip()
+				return "noclip on"
+			end,
+			off = function()
+				stopNoclip()
+			end,
+		},
+		{
+			name = "infjump", kind = "toggle",
+			desc = "Jump again while already in the air.",
+			on = function()
+				stopInfJump()
+				infJumpConn = UserInputService.JumpRequest:Connect(function()
+					local h = getHum()
+					if h then
+						h:ChangeState(Enum.HumanoidStateType.Jumping)
+					end
+				end)
+				return "infinite jump on"
+			end,
+			off = function()
+				stopInfJump()
+			end,
+		},
+		wsDef(),
+		jpDef(),
+		lockDef({
+			name = "hipheight", args = "[n]", argKey = "value",
+			desc = "Looped HipHeight (how high your character floats). Gear sets the value.",
+			settings = {{key = "value", label = "HipHeight", default = 5, min = -50, max = 200}},
+		}, getHum, function(cfg)
+			return {HipHeight = cfg.value}
+		end),
+		lockDef({
+			name = "gravity", args = "[n]", argKey = "value",
+			desc = "Looped workspace gravity. Off restores the saved value. Gear sets the value.",
+			settings = {{key = "value", label = "Gravity", default = 50, min = 0, max = 1000}},
+		}, function()
+			return Workspace
+		end, function(cfg)
+			return {Gravity = cfg.value}
+		end),
+		lockDef({
+			name = "fov", args = "[n]", argKey = "value",
+			desc = "Looped camera field of view. Off restores the saved value. Gear sets the value.",
+			settings = {{key = "value", label = "Field of view", default = 100, min = 1, max = 120}},
+		}, function()
+			return Workspace.CurrentCamera
+		end, function(cfg)
+			return {FieldOfView = cfg.value}
+		end),
+		{
+			name = "spin", args = "[speed]", kind = "toggle", perChar = true, argKey = "speed",
+			desc = "Spin your character.",
+			settings = {{key = "speed", label = "Spin speed", default = 20, min = -500, max = 500}},
+			on = function(cfg)
+				local root = needRoot()
+				stopSpin()
+				local bav = Instance.new("BodyAngularVelocity")
+				bav.Name = "SW_Spin"
+				bav.MaxTorque = Vector3.new(0, 1e9, 0)
+				bav.AngularVelocity = Vector3.new(0, cfg.speed, 0)
+				bav.Parent = root
+				return "spin on, speed " .. cfg.speed
+			end,
+			off = function()
+				stopSpin()
+			end,
+		},
+		{
+			name = "fullbright", kind = "toggle",
+			desc = "Max out lighting so everything is visible. Client side visual only.",
+			on = function()
+				if not fbOrig then
+					fbOrig = {
+						Brightness = Lighting.Brightness,
+						ClockTime = Lighting.ClockTime,
+						FogEnd = Lighting.FogEnd,
+						GlobalShadows = Lighting.GlobalShadows,
+						Ambient = Lighting.Ambient,
+						OutdoorAmbient = Lighting.OutdoorAmbient,
+					}
+				end
+				Lighting.Brightness = 2
+				Lighting.ClockTime = 14
+				Lighting.FogEnd = 1e5
+				Lighting.GlobalShadows = false
+				Lighting.Ambient = Color3.fromRGB(178, 178, 178)
+				Lighting.OutdoorAmbient = Color3.fromRGB(178, 178, 178)
+				return "fullbright on"
+			end,
+			off = function()
+				if not fbOrig then
+					return
+				end
+				for k, v in pairs(fbOrig) do
+					Lighting[k] = v
+				end
+				fbOrig = nil
+			end,
+		},
+		{
+			name = "equiptools", alias = {"equip"},
+			desc = "Equip every tool in your backpack at once.",
+			run = function()
+				local char = lp.Character
+				if not char then
+					error("no character", 0)
+				end
+				local n = 0
+				for _, t in ipairs(lp.Backpack:GetChildren()) do
+					if t:IsA("Tool") then
+						t.Parent = char
+						n += 1
+					end
+				end
+				if n == 0 then
+					return "backpack has no tools"
+				end
+				return "equipped " .. n .. " tool(s)"
+			end,
+		},
+		{
+			name = "to", alias = {"goto", "tp"}, args = "<player>", needsArgs = true,
+			desc = "Teleport to a player. Partial names and display names work.",
+			run = function(a)
+				if not a[1] then
+					error("usage: to <player>", 0)
+				end
+				local target = findPlayer(a[1])
+				if not target then
+					error("no player matches '" .. a[1] .. "'", 0)
+				end
+				local tr = target.Character and target.Character:FindFirstChild("HumanoidRootPart")
+				if not tr then
+					error(target.Name .. " has no character loaded", 0)
+				end
+				needRoot().CFrame = tr.CFrame * CFrame.new(0, 0, 3)
+				return "teleported to " .. target.Name
+			end,
+		},
+		{
+			name = "sit",
+			desc = "Make your character sit.",
+			run = function()
+				needHum().Sit = true
+				return "sitting"
+			end,
+		},
+		{
+			name = "reset",
+			desc = "Reset your character.",
+			run = function()
+				needHum().Health = 0
+				return "reset"
+			end,
+		},
+	}
+
+	---------- touch fling ----------
+
+	-- a huge velocity exists only for the physics step, then is put back before the frame renders
+	local touchToken
+	local TOUCH_MAX_FLAT, TOUCH_MAX_UP = 150, 80 -- studs/s, raise if you run with a higher walkspeed or jumppower
+
+	local function startTouchFling()
+		needRoot()
+		local token = {}
+		touchToken = token
+		task.spawn(function()
+			local nudge = 0.1
+			while touchToken == token do
+				RunService.Heartbeat:Wait()
+				local root = getRoot()
+				if root and touchToken == token then
+					local velocity = root.AssemblyLinearVelocity
+					-- recoil from a hit would launch us and end in fall damage, so cap what we keep
+					local flat = Vector3.new(velocity.X, 0, velocity.Z)
+					if flat.Magnitude > TOUCH_MAX_FLAT then
+						flat = Vector3.zero
+					end
+					velocity = Vector3.new(flat.X, math.min(velocity.Y, TOUCH_MAX_UP), flat.Z)
+					-- sideways spike only: the real vertical speed is never multiplied or raised
+					local aim = flat.Magnitude > 1 and flat or root.CFrame.LookVector * Vector3.new(1, 0, 1)
+					if aim.Magnitude < 0.1 then
+						aim = Vector3.xAxis
+					end
+					root.AssemblyLinearVelocity = aim.Unit * 10000 + Vector3.new(0, velocity.Y, 0)
+					RunService.RenderStepped:Wait()
+					if root.Parent then
+						root.AssemblyLinearVelocity = velocity
+					end
+					RunService.Stepped:Wait()
+					if root.Parent and touchToken == token then
+						root.AssemblyLinearVelocity = velocity + Vector3.new(0, nudge, 0)
+						nudge = -nudge
+					end
+				end
+			end
+		end)
+	end
+
+	table.insert(defs, {
+		name = "touchfling", alias = {"tfling"}, kind = "toggle",
+		desc = "Fling players you walk into.",
+		on = function()
+			startTouchFling()
+			return "touchfling on"
+		end,
+		off = function()
+			touchToken = nil
+		end,
+	})
+
+	local posGui
+	table.insert(defs, {
+		name = "possaver", alias = {"pos"}, kind = "toggle",
+		desc = "Save and teleport to positions.",
+		on = function()
+			posGui = utils.openPosSaver(function()
+				utils.runCommand("unpossaver")
+			end)
+			return "possaver open"
+		end,
+		off = function()
+			if posGui then
+				posGui:Destroy()
+				posGui = nil
+			end
+		end,
+	})
+
+	---------- invisible ----------
+
+	-- the root is moved away for the replication step and put back before the frame renders,
+	-- with CameraOffset cancelling the move so the view stays put
+	-- Seat: welds the character to a part only this client has, which becomes the assembly root, so the
+	-- server stops getting our position and keeps us where we were parked.
+	local invisConn, invisSeat, invisToken
+	local invisFaded = {} -- part -> original Transparency
+
+	local function stopInvisible()
+		invisToken = nil
+		if invisSeat then
+			invisSeat:Destroy() -- the root owns the assembly again and our real position is sent
+			invisSeat = nil
+		end
+		if invisConn then
+			invisConn:Disconnect()
+			invisConn = nil
+		end
+		for part, was in pairs(invisFaded) do
+			if part.Parent then
+				part.Transparency = was
+			end
+		end
+		table.clear(invisFaded)
+	end
+
+	local function startSeatInvisible(height)
+		local root, char = needRoot(), lp.Character
+		local token = {}
+		invisToken = token
+		task.spawn(function()
+			local home = root.CFrame
+			-- always up: parking below the map would get us killed by the void
+			local away = home + Vector3.new(0, height, 0)
+			local started = os.clock()
+			-- stay there long enough for the server to receive it
+			while os.clock() - started < 0.4 do
+				if invisToken ~= token or not root.Parent then
+					if root.Parent then
+						root.CFrame = home
+					end
+					return
+				end
+				root.CFrame = away
+				root.AssemblyLinearVelocity = Vector3.zero
+				RunService.Heartbeat:Wait()
+			end
+			if invisToken ~= token or lp.Character ~= char then
+				return
+			end
+			local seat = Instance.new("Seat")
+			seat.Name = "SW_InvisSeat"
+			seat.Disabled = true
+			seat.CanCollide = false
+			seat.CanTouch = false
+			seat.Transparency = 1
+			seat.Size = Vector3.new(2, 0.2, 2)
+			seat.RootPriority = 127
+			seat.CFrame = root.CFrame
+			local weld = Instance.new("Weld")
+			weld.Part0, weld.Part1 = seat, root
+			weld.Parent = seat
+			seat.Parent = char
+			invisSeat = seat
+			RunService.Heartbeat:Wait()
+			if invisToken == token and seat.Parent then
+				seat.CFrame = home
+				seat.AssemblyLinearVelocity = Vector3.zero
+			end
+		end)
+	end
+
+	local function startInvisible(depth, method)
+		stopInvisible()
+		needRoot()
+		needHum()
+		for _, part in ipairs(lp.Character:GetDescendants()) do
+			if part:IsA("BasePart") and part.Transparency < 0.5 then
+				invisFaded[part] = part.Transparency
+				part.Transparency = 0.5
+			end
+		end
+		if method == "Seat" then
+			startSeatInvisible(depth)
+			return
+		end
+		local shift = Vector3.new(0, method == "Sky" and depth or -depth, 0)
+		invisConn = RunService.Heartbeat:Connect(function()
+			local root, hum = getRoot(), getHum()
+			if not root or not hum or hum.Health <= 0 then
+				return
+			end
+			local home, offset = root.CFrame, hum.CameraOffset
+			local away = home + shift
+			root.CFrame = away
+			hum.CameraOffset = away:PointToObjectSpace(home.Position)
+			RunService.RenderStepped:Wait()
+			if root.Parent then
+				root.CFrame = home
+				hum.CameraOffset = offset
+			end
+		end)
+	end
+
+	table.insert(defs, {
+		name = "invisible", alias = {"invis"}, args = "[depth] [method]", kind = "toggle", perChar = true, argKey = "depth",
+		desc = "Others see you far away. Seat parks you in the sky. Gear: depth + method.",
+		settings = {
+			{key = "depth", label = "Depth (studs)", default = 20000, min = 10, max = 1000000},
+			{key = "method", label = "Method", type = "choice", options = {"Seat", "Under", "Sky"}, default = "Seat"},
+		},
+		on = function(cfg)
+			startInvisible(cfg.depth, cfg.method)
+			return "invisible on, " .. cfg.method .. " " .. cfg.depth
+		end,
+		off = stopInvisible,
+	})
+
+	---------- reach ----------
+
+	-- Touch: reports touches between your tool and nearby players. Size: enlarges the tool's hit part.
+	-- Both only matter for weapons that detect hits with Touched.
+	local reachConn
+	local reachSaved = {} -- part -> original properties
+
+	local function reachRestore()
+		for part, was in pairs(reachSaved) do
+			if part.Parent then
+				part.Size, part.Massless, part.CanCollide = was.Size, was.Massless, was.CanCollide
+			end
+		end
+		table.clear(reachSaved)
+	end
+
+	local function stopReach()
+		if reachConn then
+			reachConn:Disconnect()
+			reachConn = nil
+		end
+		reachRestore()
+	end
+
+	local function hitParts(tool)
+		local found = {}
+		for _, d in ipairs(tool:GetDescendants()) do
+			if d:IsA("TouchTransmitter") and d.Parent:IsA("BasePart") then
+				table.insert(found, d.Parent)
+			end
+		end
+		if #found == 0 then
+			local handle = tool:FindFirstChild("Handle")
+			if handle and handle:IsA("BasePart") then
+				table.insert(found, handle)
+			end
+		end
+		return found
+	end
+
+	local REACH_TARGETS = {"HumanoidRootPart", "Head", "Torso", "UpperTorso"}
+
+	local function startReach(range, method)
+		stopReach()
+		if method == "Touch" and typeof(firetouchinterest) ~= "function" then
+			error("this executor has no firetouchinterest, use the Size method", 0)
+		end
+		reachConn = RunService.Stepped:Connect(function()
+			local char, root = lp.Character, getRoot()
+			local tool = char and char:FindFirstChildOfClass("Tool")
+			if not tool or not root then
+				reachRestore()
+				return
+			end
+			local parts = hitParts(tool)
+			if method == "Size" then
+				for _, part in ipairs(parts) do
+					if not reachSaved[part] then
+						reachSaved[part] = {Size = part.Size, Massless = part.Massless, CanCollide = part.CanCollide}
+						part.Massless = true
+						part.Size = Vector3.new(range, range, range)
+					end
+					part.CanCollide = false
+				end
+				return
+			end
+			for _, player in ipairs(Players:GetPlayers()) do
+				local c = player ~= lp and player.Character
+				local hum = c and c:FindFirstChildOfClass("Humanoid")
+				local theirRoot = c and c:FindFirstChild("HumanoidRootPart")
+				if hum and theirRoot and hum.Health > 0 and (theirRoot.Position - root.Position).Magnitude <= range then
+					for _, part in ipairs(parts) do
+						for _, name in ipairs(REACH_TARGETS) do
+							local target = c:FindFirstChild(name)
+							if target then
+								firetouchinterest(part, target, 0)
+								firetouchinterest(part, target, 1)
+							end
+						end
+					end
+				end
+			end
+		end)
+	end
+
+	table.insert(defs, {
+		name = "reach", args = "[range] [method]", kind = "toggle", argKey = "range",
+		desc = "Longer reach for touch-based tools. Gear: range + method.",
+		settings = {
+			{key = "range", label = "Range (studs)", default = 15, min = 1, max = 100},
+			{key = "method", label = "Method", type = "choice", options = {"Touch", "Size"}, default = "Touch"},
+		},
+		on = function(cfg)
+			startReach(cfg.range, cfg.method)
+			return "reach on, " .. cfg.method .. " " .. cfg.range
+		end,
+		off = stopReach,
+	})
+
+	---------- hitbox ----------
+
+	-- enlarges a part of other players locally. NoCollisionConstraints keep the big part from ever
+	-- pushing you, even if the Humanoid switches CanCollide back on.
+	local hitboxConn
+	local hitboxSaved = {} -- part -> {original properties, constraints, mine = character they were made for}
+
+	local function dropConstraints(entry)
+		for _, c in ipairs(entry.constraints) do
+			c:Destroy()
+		end
+		table.clear(entry.constraints)
+		entry.mine = nil
+	end
+
+	local function stopHitbox()
+		if hitboxConn then
+			hitboxConn:Disconnect()
+			hitboxConn = nil
+		end
+		for part, e in pairs(hitboxSaved) do
+			dropConstraints(e)
+			if part.Parent then
+				part.Size, part.Transparency = e.Size, e.Transparency
+				part.CanCollide, part.Massless = e.CanCollide, e.Massless
+			end
+		end
+		table.clear(hitboxSaved)
+	end
+
+	local function startHitbox(size, partName)
+		stopHitbox()
+		hitboxConn = RunService.Stepped:Connect(function()
+			local mine = lp.Character
+			for part, e in pairs(hitboxSaved) do
+				if not part.Parent then
+					dropConstraints(e)
+					hitboxSaved[part] = nil
+				end
+			end
+			for _, player in ipairs(Players:GetPlayers()) do
+				local c = player ~= lp and player.Character
+				local part = c and c:FindFirstChild(partName)
+				if part and part:IsA("BasePart") then
+					local e = hitboxSaved[part]
+					if not e then
+						e = {Size = part.Size, Transparency = part.Transparency, CanCollide = part.CanCollide,
+							Massless = part.Massless, constraints = {}}
+						hitboxSaved[part] = e
+					end
+					if mine and e.mine ~= mine and mine:FindFirstChild("HumanoidRootPart") then
+						dropConstraints(e)
+						e.mine = mine
+						for _, p in ipairs(mine:GetDescendants()) do
+							if p:IsA("BasePart") then
+								local nc = Instance.new("NoCollisionConstraint")
+								nc.Part0, nc.Part1 = part, p
+								nc.Parent = part
+								table.insert(e.constraints, nc)
+							end
+						end
+					end
+					part.CanCollide = false
+					part.Massless = true
+					part.Size = Vector3.new(size, size, size)
+					part.Transparency = 0.7
+				end
+			end
+		end)
+	end
+
+	table.insert(defs, {
+		name = "hitbox", alias = {"hb"}, args = "[size] [part]", kind = "toggle", argKey = "size",
+		desc = "Bigger hitbox on other players without pushing you. Gear: size + part.",
+		settings = {
+			{key = "size", label = "Size (studs)", default = 10, min = 2, max = 50},
+			{key = "part", label = "Part", type = "choice", options = {"HumanoidRootPart", "Head"}, default = "HumanoidRootPart"},
+		},
+		on = function(cfg)
+			startHitbox(cfg.size, cfg.part)
+			return "hitbox on, " .. cfg.size .. ", " .. cfg.part
+		end,
+		off = stopHitbox,
+	})
+
+	local lookup, offLookup = {}, {}
+	for _, d in ipairs(defs) do
+		d.kind = d.kind or "action"
+		d.active = false
+		d.cfg = {}
+		for _, s in ipairs(d.settings or {}) do
+			d.cfg[s.key] = s.default
+		end
+		lookup[d.name] = d
+		for _, al in ipairs(d.alias or {}) do
+			lookup[al] = d
+		end
+		for _, al in ipairs(d.offAlias or {}) do
+			offLookup[al] = d
+		end
+	end
+
+	local function settingOf(def, key)
+		for _, s in ipairs(def.settings or {}) do
+			if s.key == key then
+				return s
+			end
+		end
+	end
+
+	---------- runner ----------
+
+	local ON_COLOR = Color3.fromRGB(178, 178, 178)
+	local OFF_COLOR = Color3.fromRGB(120, 120, 120)
+	local PINK = utils.theme.accent
+	local FONT_MED = Font.new("rbxassetid://11702779409", Enum.FontWeight.Medium, Enum.FontStyle.Normal)
+	local FONT_BOLD = Font.new("rbxassetid://11702779409", Enum.FontWeight.Bold, Enum.FontStyle.Normal)
+	local GEAR_ICON = "rbxassetid://102545631972477" -- Settings icon from SynapseCMD
+
+	local function setStatus(ok, msg)
+		statusLabel.Text = (ok and "ok: " or "error: ") .. msg
+		statusLabel.TextColor3 = ok and ON_COLOR or PINK
+	end
+
+	local panelDef, refreshPanel
+
+	local function refreshRow(def)
+		local badge = def.badge
+		if badge then
+			local on = def.active
+			badge.Text = on and "ON" or "OFF"
+			badge.TextColor3 = on and utils.theme.on or OFF_COLOR
+			badge.BackgroundColor3 = on and utils.theme.on or OFF_COLOR
+		end
+		if panelDef == def and refreshPanel then
+			refreshPanel()
+		end
+	end
+
+	local function setToggle(def, on)
+		if on then
+			if def.active then
+				pcall(def.off)
+			end
+			def.active = true
+			local ok, res = pcall(def.on, def.cfg)
+			if not ok then
+				def.active = false
+				pcall(def.off)
+				refreshRow(def)
+				return false, def.name .. ": " .. tostring(res)
+			end
+			refreshRow(def)
+			return true, type(res) == "string" and res or (def.name .. " on")
+		end
+		if def.active then
+			def.active = false
+			pcall(def.off)
+		end
+		refreshRow(def)
+		return true, def.name .. " off"
+	end
+
+	local function runCommand(raw)
+		local line = tostring(raw or ""):match("^%s*;?%s*(.-)%s*$")
+		if line == "" then
+			setStatus(false, "empty command")
+			return false
+		end
+		local parts = {}
+		for w in line:gmatch("%S+") do
+			table.insert(parts, w)
+		end
+		local name = table.remove(parts, 1):lower()
+		local def, negate = lookup[name], false
+		if not def then
+			def = offLookup[name]
+			if def then
+				negate = true
+			elseif name:sub(1, 2) == "un" then
+				local base = lookup[name:sub(3)]
+				if base and base.kind == "toggle" then
+					def, negate = base, true
+				end
+			end
+		end
+		if not def then
+			setStatus(false, "unknown command '" .. name .. "'")
+			return false
+		end
+
+		if def.kind ~= "toggle" then
+			local ok, res = pcall(def.run, parts)
+			if res == nil then
+				res = "done"
+			end
+			setStatus(ok, tostring(res))
+			return ok
+		end
+
+		local ok, res
+		if negate then
+			ok, res = setToggle(def, false)
+		elseif parts[1] ~= nil and def.argKey then
+			for _, w in ipairs(parts) do
+				local n = tonumber(w)
+				if n then
+					if n ~= n or math.abs(n) == math.huge then
+						setStatus(false, "'" .. w .. "' is not a valid number")
+						return false
+					end
+					local s = settingOf(def, def.argKey)
+					def.cfg[def.argKey] = math.clamp(n, s.min or -math.huge, s.max or math.huge)
+				else
+					local found
+					if w:lower() == "bypass" then
+						w = "dynamic"
+					end
+					for _, s in ipairs(def.settings or {}) do
+						for _, opt in ipairs(s.options or {}) do
+							if opt:lower() == w:lower() then
+								def.cfg[s.key] = opt
+								found = true
+							end
+						end
+					end
+					if not found then
+						setStatus(false, "'" .. w .. "' is neither a number nor a mode, usage: " .. def.name .. " " .. (def.args or ""))
+						return false
+					end
+				end
+			end
+			ok, res = setToggle(def, true)
+		else
+			ok, res = setToggle(def, not def.active)
+		end
+		setStatus(ok, res)
+		return ok
+	end
+
+	utils.runCommand = runCommand
+
+	---------- settings panel (opened by the gear on a row) ----------
+
+	local function mk(class, props, parent)
+		local inst = Instance.new(class)
+		for k, v in pairs(props) do
+			inst[k] = v
+		end
+		inst.Parent = parent
+		return inst
+	end
+
+	local function corner(parent, r)
+		return mk("UICorner", {CornerRadius = UDim.new(0, r)}, parent)
+	end
+
+	local panel = mk("Frame", {
+		Name = "cmdSettings",
+		Position = UDim2.new(0, 16, 0, 53),
+		Size = UDim2.new(0, 540, 0, 187),
+		BackgroundColor3 = Color3.fromRGB(10, 10, 10),
+		BorderSizePixel = 0,
+		Active = true,
+		Visible = false,
+		ClipsDescendants = true,
+		ZIndex = 10,
+	}, ETabHolder)
+	mk("UIStroke", {Color = Color3.fromRGB(32, 32, 32)}, panel)
+	corner(panel, 7)
+
+	local panelTitle = mk("TextLabel", {
+		BackgroundTransparency = 1,
+		Position = UDim2.new(0, 12, 0, 7),
+		Size = UDim2.new(1, -110, 0, 24),
+		FontFace = FONT_BOLD,
+		RichText = true,
+		TextSize = 16,
+		TextColor3 = Color3.fromRGB(255, 255, 255),
+		TextXAlignment = Enum.TextXAlignment.Left,
+		Text = "",
+		ZIndex = 11,
+	}, panel)
+
+	local backBtn = mk("TextButton", {
+		Text = "Back",
+		AutoButtonColor = false,
+		Position = UDim2.new(1, -86, 0, 6),
+		Size = UDim2.new(0, 74, 0, 26),
+		BackgroundColor3 = utils.theme.accent2,
+		BorderSizePixel = 0,
+		FontFace = FONT_BOLD,
+		TextSize = 14,
+		TextColor3 = Color3.fromRGB(255, 255, 255),
+		ZIndex = 11,
+	}, panel)
+	corner(backBtn, 7)
+	backBtn.MouseButton1Click:Connect(function()
+		panel.Visible = false
+		panelDef = nil
+	end)
+
+	local panelBody = mk("ScrollingFrame", {
+		BackgroundTransparency = 1,
+		BorderSizePixel = 0,
+		Position = UDim2.new(0, 10, 0, 38),
+		Size = UDim2.new(1, -20, 1, -44),
+		CanvasSize = UDim2.new(0, 0, 0, 0),
+		AutomaticCanvasSize = Enum.AutomaticSize.Y,
+		ScrollingDirection = Enum.ScrollingDirection.Y,
+		ScrollBarThickness = 2,
+		ScrollBarImageColor3 = utils.theme.accent,
+		ZIndex = 11,
+	}, panel)
+	mk("UIListLayout", {Padding = UDim.new(0, 4), SortOrder = Enum.SortOrder.LayoutOrder}, panelBody)
+
+	local panelSwitch
+
+	local function paintSwitch()
+		if not panelSwitch or not panelDef then
+			return
+		end
+		local on = panelDef.active
+		panelSwitch.Text = on and "ON" or "OFF"
+		panelSwitch.BackgroundColor3 = on and utils.theme.on or Color3.fromRGB(45, 45, 45)
+		panelSwitch.TextColor3 = on and Color3.fromRGB(10, 10, 10) or Color3.fromRGB(150, 150, 150)
+	end
+	refreshPanel = paintSwitch
+
+	local function panelRow(order, text, labelW)
+		local holder = mk("Frame", {
+			LayoutOrder = order,
+			Size = UDim2.new(1, -4, 0, 34),
+			BackgroundColor3 = Color3.fromRGB(20, 20, 20),
+			BorderSizePixel = 0,
+			ZIndex = 11,
+		}, panelBody)
+		corner(holder, 6)
+		mk("TextLabel", {
+			BackgroundTransparency = 1,
+			Position = UDim2.new(0, 10, 0, 0),
+			Size = labelW or UDim2.new(1, -150, 1, 0),
+			FontFace = FONT_MED,
+			RichText = true,
+			TextSize = 14,
+			TextColor3 = Color3.fromRGB(235, 235, 235),
+			TextXAlignment = Enum.TextXAlignment.Left,
+			Text = text,
+			ZIndex = 12,
+		}, holder)
+		return holder
+	end
+
+	-- a changed value restarts an active command so the new value takes effect at once
+	local function applySetting(def, key, value)
+		def.cfg[key] = value
+		if def.active then
+			local ok, msg = setToggle(def, true)
+			setStatus(ok, msg)
+		end
+	end
+
+	local function openSettings(def)
+		for _, child in ipairs(panelBody:GetChildren()) do
+			if child:IsA("GuiObject") then
+				child:Destroy()
+			end
+		end
+		panelDef = def
+		panelTitle.Text = '<font color="rgb(110, 110, 110)">' .. def.name .. '</font> settings'
+
+		local enabledRow = panelRow(1, "Enabled")
+		panelSwitch = mk("TextButton", {
+			AutoButtonColor = false,
+			Position = UDim2.new(1, -130, 0.5, -13),
+			Size = UDim2.new(0, 120, 0, 26),
+			BorderSizePixel = 0,
+			FontFace = FONT_BOLD,
+			TextSize = 14,
+			Text = "",
+			ZIndex = 12,
+		}, enabledRow)
+		corner(panelSwitch, 6)
+		panelSwitch.MouseButton1Click:Connect(function()
+			local ok, msg = setToggle(def, not def.active)
+			setStatus(ok, msg)
+		end)
+		paintSwitch()
+
+		for i, s in ipairs(def.settings or {}) do
+			if s.type == "choice" then
+				local holder = panelRow(i + 1, s.label, UDim2.new(0, 120, 1, 0))
+				local count, gap = #s.options, 4
+				local width = math.floor((516 - 140 - 10 - gap * (count - 1)) / count)
+				local buttons = {}
+				local function paint()
+					for opt, btn in pairs(buttons) do
+						local selected = def.cfg[s.key] == opt
+						btn.BackgroundColor3 = selected and utils.theme.on or Color3.fromRGB(38, 38, 38)
+						btn.TextColor3 = selected and Color3.fromRGB(255, 255, 255) or Color3.fromRGB(150, 150, 150)
+					end
+				end
+				for n, opt in ipairs(s.options) do
+					local btn = mk("TextButton", {
+						Text = opt,
+						AutoButtonColor = false,
+						Position = UDim2.new(0, 140 + (n - 1) * (width + gap), 0.5, -13),
+						Size = UDim2.new(0, width, 0, 26),
+						BorderSizePixel = 0,
+						FontFace = FONT_BOLD,
+						TextSize = 13,
+						ZIndex = 12,
+					}, holder)
+					corner(btn, 6)
+					buttons[opt] = btn
+					btn.MouseButton1Click:Connect(function()
+						if def.cfg[s.key] ~= opt then
+							applySetting(def, s.key, opt)
+						end
+						paint()
+					end)
+				end
+				paint()
+			else
+				local range = ' <font color="rgb(120, 120, 120)">(' .. s.min .. " to " .. s.max .. ")</font>"
+				local holder = panelRow(i + 1, s.label .. range)
+				local field = mk("TextBox", {
+					Position = UDim2.new(1, -130, 0.5, -13),
+					Size = UDim2.new(0, 120, 0, 26),
+					BackgroundColor3 = Color3.fromRGB(0, 0, 0),
+					BorderSizePixel = 0,
+					ClearTextOnFocus = false,
+					FontFace = FONT_MED,
+					TextSize = 14,
+					TextColor3 = Color3.fromRGB(255, 255, 255),
+					Text = tostring(def.cfg[s.key]),
+					ZIndex = 12,
+				}, holder)
+				corner(field, 6)
+				field.FocusLost:Connect(function()
+					local n = tonumber(field.Text)
+					if n and n == n and math.abs(n) ~= math.huge then
+						applySetting(def, s.key, math.clamp(n, s.min, s.max))
+					end
+					field.Text = tostring(def.cfg[s.key])
+				end)
+			end
+		end
+
+		mk("TextLabel", {
+			LayoutOrder = 99,
+			BackgroundTransparency = 1,
+			Size = UDim2.new(1, -4, 0, 18),
+			FontFace = FONT_MED,
+			TextSize = 11,
+			TextColor3 = Color3.fromRGB(120, 120, 120),
+			TextXAlignment = Enum.TextXAlignment.Left,
+			Text = "While ON this stays active after you die or respawn.",
+			ZIndex = 12,
+		}, panelBody)
+
+		panel.Visible = true
+	end
+
+	---------- list rows ----------
+
+	local function esc(s)
+		return (s:gsub("<", "&lt;"):gsub(">", "&gt;"))
+	end
+
+	for i, def in ipairs(defs) do
+		local isToggle = def.kind == "toggle"
+		local hasGear = def.settings ~= nil
+		local textW = hasGear and -108 or (isToggle and -80 or -20)
+
+		local row = Instance.new("TextButton")
+		row.Name = "cmd_" .. def.name
+		row.LayoutOrder = i
+		row.Size = UDim2.new(1, 0, 0, 46)
+		row.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+		row.BorderSizePixel = 0
+		row.AutoButtonColor = false
+		row.Text = ""
+		row.Parent = cmdList
+
+		local rowCorner = Instance.new("UICorner")
+		rowCorner.CornerRadius = UDim.new(0, 6)
+		rowCorner.Parent = row
+
+		local title = Instance.new("TextLabel")
+		title.Name = "title"
+		title.BackgroundTransparency = 1
+		title.BorderSizePixel = 0
+		title.Position = UDim2.new(0, 10, 0, 5)
+		title.Size = UDim2.new(1, textW, 0, 20)
+		title.FontFace = FONT_BOLD
+		title.RichText = true
+		title.TextSize = 16
+		title.TextColor3 = Color3.fromRGB(255, 255, 255)
+		title.TextXAlignment = Enum.TextXAlignment.Left
+		title.Text = '<font color="rgb(110, 110, 110)">' .. def.name .. "</font>"
+			.. (def.args and (' <font color="rgb(120, 120, 120)">' .. esc(def.args) .. "</font>") or "")
+		title.Parent = row
+
+		local desc = Instance.new("TextLabel")
+		desc.Name = "desc"
+		desc.BackgroundTransparency = 1
+		desc.BorderSizePixel = 0
+		desc.Position = UDim2.new(0, 10, 0, 26)
+		desc.Size = UDim2.new(1, textW, 0, 14)
+		desc.FontFace = FONT_MED
+		desc.TextSize = 12
+		desc.TextColor3 = Color3.fromRGB(144, 144, 144)
+		desc.TextTruncate = Enum.TextTruncate.AtEnd
+		desc.TextXAlignment = Enum.TextXAlignment.Left
+		desc.Text = def.desc
+		desc.Parent = row
+
+		if isToggle then
+			local badge = Instance.new("TextLabel")
+			badge.Name = "badge"
+			badge.BorderSizePixel = 0
+			badge.BackgroundTransparency = 0.82
+			badge.Position = UDim2.new(1, -62, 0.5, -11)
+			badge.Size = UDim2.new(0, 54, 0, 22)
+			badge.FontFace = FONT_BOLD
+			badge.TextSize = 14
+			badge.Text = ""
+			badge.Parent = row
+			local badgeCorner = Instance.new("UICorner")
+			badgeCorner.CornerRadius = UDim.new(0, 6)
+			badgeCorner.Parent = badge
+			def.badge = badge
+			refreshRow(def)
+		end
+
+		if hasGear then
+			local gear = Instance.new("ImageButton")
+			gear.Name = "gear"
+			gear.AutoButtonColor = false
+			gear.BackgroundTransparency = 1
+			gear.BorderSizePixel = 0
+			gear.Position = UDim2.new(1, -94, 0.5, -11)
+			gear.Size = UDim2.new(0, 22, 0, 22)
+			gear.Image = GEAR_ICON
+			gear.ImageColor3 = Color3.fromRGB(170, 170, 170)
+			gear.Parent = row
+			gear.MouseButton1Click:Connect(function()
+				openSettings(def)
+			end)
+		end
+
+		row.MouseEnter:Connect(function()
+			tweenService:Create(row, TweenInfo.new(0.15, Enum.EasingStyle.Linear), {BackgroundColor3 = Color3.fromRGB(32, 32, 32)}):Play()
+		end)
+		row.MouseLeave:Connect(function()
+			tweenService:Create(row, TweenInfo.new(0.15, Enum.EasingStyle.Linear), {BackgroundColor3 = Color3.fromRGB(20, 20, 20)}):Play()
+		end)
+
+		row.MouseButton1Click:Connect(function()
+			if def.needsArgs then
+				cmdBox.Text = def.name .. " "
+				cmdBox:CaptureFocus()
+			else
+				cmdBox.Text = ""
+				runCommand(def.name)
+			end
+		end)
+
+		def.row = row
+	end
+
+	local function applyFilter()
+		local first = cmdBox.Text:lower():match("^%s*;?%s*(%S*)") or ""
+		local base = first:sub(1, 2) == "un" and first:sub(3) or nil
+		local function hit(n, q)
+			return q ~= "" and n:sub(1, #q) == q
+		end
+		for _, d in ipairs(defs) do
+			local show = first == "" or hit(d.name, first)
+			if not show then
+				for _, al in ipairs(d.alias or {}) do
+					show = show or hit(al, first)
+				end
+				for _, al in ipairs(d.offAlias or {}) do
+					show = show or hit(al, first)
+				end
+				if base and d.kind == "toggle" then
+					show = hit(d.name, base)
+				end
+			end
+			d.row.Visible = show
+		end
+	end
+
+	cmdBox:GetPropertyChangedSignal("Text"):Connect(applyFilter)
+
+	cmdBox.FocusLost:Connect(function(enterPressed)
+		if enterPressed and cmdBox.Text:match("%S") then
+			if runCommand(cmdBox.Text) then
+				cmdBox.Text = ""
+			end
+		end
+	end)
+
+	runBtn.MouseButton1Click:Connect(function()
+		if runCommand(cmdBox.Text) then
+			cmdBox.Text = ""
+		end
+	end)
+
+	-- toggles that live on objects the game destroys with the character are re-created after every respawn
+	lp.CharacterAdded:Connect(function(char)
+		task.spawn(function()
+			char:WaitForChild("Humanoid", 10)
+			char:WaitForChild("HumanoidRootPart", 10)
+			task.wait(0.25)
+			if lp.Character ~= char then
+				return
+			end
+			for _, d in ipairs(defs) do
+				if d.active and d.perChar then
+					pcall(d.off)
+					local ok, err = pcall(d.on, d.cfg)
+					if not ok then
+						d.active = false
+						refreshRow(d)
+						setStatus(false, d.name .. ": " .. tostring(err))
+					end
+				end
+			end
+		end)
+	end)
+
+	statusLabel.Text = "Tap a row to toggle it, gear opens its settings. ON stays active after you die."
+	statusLabel.TextSize = 11
+end
+
+buildAdmin()
+end
+
+---------- [] Set hover animations [] ---------- 
+
+utils.hoverEffect(runBtn)
+utils.hoverEffect(searchBtn)
+
+---------- [] Players tab [] ----------
+
+-- own function = own register budget, like buildAdmin
+do
+local function buildPlayersTab()
+	local Players = cloneref(game:GetService("Players"))
+	local RunService = cloneref(game:GetService("RunService"))
+	local Workspace = cloneref(game:GetService("Workspace"))
+	local lp = Players.LocalPlayer
+	local theme = utils.theme
+
+	-- distances in studs, relative to the target part. Untuned defaults, adjust per game / avatar scale.
+	local CONFIG = {
+		teleportOffset = CFrame.new(0, 0, 3),
+		headsitOffset = CFrame.new(0, 1.6, 0.3),
+		backpackOffset = CFrame.new(0, 0, 1.1) * CFrame.Angles(0, math.pi, 0),
+		flingSeconds = 2.5,
+		flingSpin = 9e4,
+		flingDoneSpeed = 500,
+		flingMaxChase = 150, -- studs the target may move from where it stood
+	}
+
+	local page = Instance.new("Frame")
+	page.Name = "PTabHolder"
+	page.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	page.BorderSizePixel = 0
+	page.Position = UDim2.new(0, 0, 0, 37)
+	page.Size = UDim2.new(0, 571, 0, 246)
+	page.Visible = false
+	page.Parent = Menu
+
+	local icon = Instance.new("ImageButton")
+	icon.Name = "PLAYERS_ICON"
+	icon.BackgroundTransparency = 1
+	icon.AutoButtonColor = false
+	icon.Position = UDim2.new(0, 427, 0, 11)
+	icon.Size = UDim2.new(0, 20, 0, 20)
+	icon.Image = "rbxassetid://116356073714133" -- ConsoleIcon from SynapseCMD
+	icon.ImageColor3 = theme.idle
+	icon.Parent = Header
+
+	utils.playersPage, utils.playersIcon = page, icon
+
+	local function label(parent, pos, size, text, textSize, color)
+		local l = Instance.new("TextLabel")
+		l.BackgroundTransparency = 1
+		l.Position = pos
+		l.Size = size
+		l.Font = Enum.Font.GothamMedium
+		l.Text = text
+		l.TextSize = textSize
+		l.TextColor3 = color
+		l.TextXAlignment = Enum.TextXAlignment.Left
+		l.TextTruncate = Enum.TextTruncate.AtEnd
+		l.Parent = parent
+		return l
+	end
+
+	local function corner(inst, radius)
+		local c = Instance.new("UICorner")
+		c.CornerRadius = UDim.new(0, radius)
+		c.Parent = inst
+	end
+
+	local status = label(page, UDim2.new(0, 10, 1, -20), UDim2.new(1, -20, 0, 18), "Press an active button again to stop it.", 11, theme.idleText)
+
+	local list = Instance.new("ScrollingFrame")
+	list.BackgroundTransparency = 1
+	list.BorderSizePixel = 0
+	list.Position = UDim2.new(0, 8, 0, 6)
+	list.Size = UDim2.new(1, -16, 1, -30)
+	list.CanvasSize = UDim2.new()
+	list.AutomaticCanvasSize = Enum.AutomaticSize.Y
+	list.ScrollingDirection = Enum.ScrollingDirection.Y
+	list.ScrollBarThickness = 3
+	list.ScrollBarImageColor3 = theme.accent
+	list.Parent = page
+
+	local layout = Instance.new("UIListLayout")
+	layout.Padding = UDim.new(0, 5)
+	layout.SortOrder = Enum.SortOrder.Name
+	layout.Parent = list
+
+	local rows = {}
+	local active -- {target, kind, button, conns, restore}
+
+	local function partsOf(player)
+		local c = player.Character
+		if not c then
+			return
+		end
+		local hum = c:FindFirstChildOfClass("Humanoid")
+		local root = c:FindFirstChild("HumanoidRootPart")
+		if hum and root and hum.Health > 0 then
+			return c, hum, root
+		end
+	end
+
+	local function zero(root)
+		root.AssemblyLinearVelocity = Vector3.zero
+		root.AssemblyAngularVelocity = Vector3.zero
+	end
+
+	local function stop(message)
+		local a = active
+		if not a then
+			return
+		end
+		active = nil
+		for _, c in ipairs(a.conns) do
+			c:Disconnect()
+		end
+		if a.restore then
+			a.restore()
+		end
+		if a.button.Parent then
+			a.button.BackgroundColor3 = theme.button
+		end
+		status.Text = message or (a.kind .. " stopped")
+	end
+
+	local function begin(target, kind, button)
+		active = {target = target, kind = kind, button = button, conns = {}}
+		button.BackgroundColor3 = theme.on
+		status.Text = kind .. ": " .. target.DisplayName
+		return active
+	end
+
+	local function teleport(target)
+		local _, hum, root = partsOf(lp)
+		local _, _, theirRoot = partsOf(target)
+		if not root or not theirRoot then
+			status.Text = "teleport: a character is not loaded or is dead"
+			return
+		end
+		stop()
+		hum.Sit = false
+		root.CFrame = theirRoot.CFrame * CONFIG.teleportOffset
+		zero(root)
+		status.Text = "teleported to " .. target.DisplayName
+	end
+
+	-- headsit and backpack: hold our root on a part of their character every physics step
+	local function attach(target, kind, button)
+		local char, hum = partsOf(lp)
+		if not char or not partsOf(target) then
+			status.Text = kind .. ": a character is not loaded or is dead"
+			return
+		end
+		local a = begin(target, kind, button)
+		local collide = {}
+
+		a.restore = function()
+			for part, was in pairs(collide) do
+				if part.Parent then
+					part.CanCollide = was
+				end
+			end
+			if hum.Parent then
+				hum.Sit = false
+			end
+		end
+
+		local function follow()
+			local myChar, myHum, root = partsOf(lp)
+			if myChar ~= char then
+				stop(kind .. " stopped: you died or respawned")
+				return
+			end
+			-- a target that is respawning is simply waited for
+			local theirChar, _, theirRoot = partsOf(target)
+			if not theirRoot then
+				return
+			end
+			local part, offset
+			if kind == "headsit" then
+				part, offset = theirChar:FindFirstChild("Head"), CONFIG.headsitOffset
+			else
+				part = theirChar:FindFirstChild("UpperTorso") or theirChar:FindFirstChild("Torso")
+				offset = CONFIG.backpackOffset
+			end
+			if not part then
+				return
+			end
+			myHum.Sit = true
+			root.CFrame = part.CFrame * offset
+			zero(root)
+		end
+
+		table.insert(a.conns, RunService.Stepped:Connect(function()
+			for _, p in ipairs(char:GetDescendants()) do
+				if p:IsA("BasePart") then
+					if collide[p] == nil then
+						collide[p] = p.CanCollide
+					end
+					p.CanCollide = false
+				end
+			end
+			follow()
+		end))
+		table.insert(a.conns, RunService.Heartbeat:Connect(follow))
+	end
+
+	local FLING_BLOCKED_STATES = {
+		Enum.HumanoidStateType.FallingDown,
+		Enum.HumanoidStateType.Ragdoll,
+		Enum.HumanoidStateType.Seated,
+	}
+
+	local function calm(char)
+		for _, p in ipairs(char:GetDescendants()) do
+			if p:IsA("BasePart") then
+				zero(p)
+			end
+		end
+	end
+
+	local function focusSelf()
+		local camera = Workspace.CurrentCamera
+		local c = lp.Character
+		local h = c and c:FindFirstChildOfClass("Humanoid")
+		if camera and h then
+			camera.CameraType = Enum.CameraType.Custom
+			camera.CameraSubject = h
+		end
+	end
+
+	-- fling: spin our root very fast inside theirs, then return to where we started.
+	-- The camera is never moved onto the target, so it cannot be left there.
+	local function fling(target, button)
+		local char, hum, root = partsOf(lp)
+		local _, _, targetRoot = partsOf(target)
+		if not root or not targetRoot then
+			status.Text = "fling: a character is not loaded or is dead"
+			return
+		end
+		if targetRoot.AssemblyLinearVelocity.Magnitude > CONFIG.flingDoneSpeed then
+			status.Text = "fling: target is already flying"
+			return
+		end
+		hum.Sit = false
+		local a = begin(target, "fling", button)
+		local home, started, wasCollide = root.CFrame, os.clock(), root.CanCollide
+		local targetStart = targetRoot.Position
+
+		-- the void kill plane would destroy our character if we follow the target down
+		local killY = Workspace.FallenPartsDestroyHeight
+		pcall(function()
+			Workspace.FallenPartsDestroyHeight = 0 / 0
+		end)
+		local stateWas = {}
+		for _, state in ipairs(FLING_BLOCKED_STATES) do
+			stateWas[state] = hum:GetStateEnabled(state)
+			hum:SetStateEnabled(state, false)
+		end
+
+		a.restore = function()
+			task.spawn(function()
+				if root.Parent and lp.Character == char then
+					root.CanCollide = wasCollide
+					calm(char)
+					root.CFrame = home
+					-- anchored for a moment so no leftover spin or momentum survives
+					root.Anchored = true
+					task.wait(0.4)
+					if root.Parent then
+						calm(char)
+						root.CFrame = home
+						root.Anchored = false
+					end
+					if hum.Parent then
+						for state, was in pairs(stateWas) do
+							hum:SetStateEnabled(state, was)
+						end
+						hum.PlatformStand = false
+						hum.Sit = false
+						hum:ChangeState(Enum.HumanoidStateType.GettingUp)
+					end
+				end
+				pcall(function()
+					Workspace.FallenPartsDestroyHeight = killY
+				end)
+				focusSelf()
+			end)
+		end
+
+		local step = 0
+		table.insert(a.conns, RunService.Heartbeat:Connect(function()
+			local myChar = partsOf(lp)
+			local _, _, theirRoot = partsOf(target)
+			if myChar ~= char or not theirRoot then
+				stop("fling stopped: a character died or respawned")
+				return
+			end
+			if theirRoot.AssemblyLinearVelocity.Magnitude > CONFIG.flingDoneSpeed
+				or (theirRoot.Position - targetStart).Magnitude > CONFIG.flingMaxChase then
+				stop("flung " .. target.DisplayName)
+				return
+			end
+			if os.clock() - started > CONFIG.flingSeconds then
+				stop("fling timed out (the game may have player collisions off)")
+				return
+			end
+			step += 1
+			local side = step % 2 == 0 and 0.5 or -0.5
+			root.CanCollide = true
+			root.CFrame = theirRoot.CFrame * CFrame.new(side, 0, 0)
+			root.AssemblyAngularVelocity = Vector3.new(0, CONFIG.flingSpin, 0)
+			root.AssemblyLinearVelocity = Vector3.new(side * 2000, 0, side * 2000)
+		end))
+	end
+
+	local ACTIONS = {
+		{text = "Teleport", run = function(target) teleport(target) end},
+		{text = "Headsit", kind = "headsit", run = function(target, b) attach(target, "headsit", b) end},
+		{text = "Backpack", kind = "backpack", run = function(target, b) attach(target, "backpack", b) end},
+		{text = "Fling", kind = "fling", run = fling},
+	}
+
+	local function addRow(player)
+		if player == lp or rows[player] then
+			return
+		end
+		local row = Instance.new("Frame")
+		row.Name = player.DisplayName:lower() .. player.UserId
+		row.BackgroundColor3 = theme.row
+		row.BorderSizePixel = 0
+		row.Size = UDim2.new(1, -6, 0, 46)
+		row.Parent = list
+		corner(row, 8)
+
+		local avatar = Instance.new("ImageLabel")
+		avatar.BackgroundColor3 = theme.button
+		avatar.BorderSizePixel = 0
+		avatar.Position = UDim2.new(0, 5, 0, 5)
+		avatar.Size = UDim2.new(0, 36, 0, 36)
+		avatar.Image = "rbxthumb://type=AvatarHeadShot&id=" .. player.UserId .. "&w=150&h=150"
+		avatar.Parent = row
+		corner(avatar, 18)
+
+		label(row, UDim2.new(0, 48, 0, 6), UDim2.new(0, 170, 0, 18), player.DisplayName, 13, Color3.fromRGB(240, 240, 240))
+		label(row, UDim2.new(0, 48, 0, 24), UDim2.new(0, 170, 0, 16), "@" .. player.Name, 11, theme.idleText)
+
+		for i, action in ipairs(ACTIONS) do
+			local b = Instance.new("TextButton")
+			b.AutoButtonColor = false
+			b.BackgroundColor3 = theme.button
+			b.BorderSizePixel = 0
+			b.Position = UDim2.new(0, 226 + (i - 1) * 78, 0, 10)
+			b.Size = UDim2.new(0, 73, 0, 26)
+			b.Font = Enum.Font.GothamBold
+			b.Text = action.text
+			b.TextSize = 11
+			b.TextColor3 = Color3.fromRGB(240, 240, 240)
+			b.Parent = row
+			corner(b, 6)
+			b.MouseButton1Click:Connect(function()
+				local myRoot = lp.Character and lp.Character:FindFirstChild("HumanoidRootPart")
+				if myRoot and myRoot.Anchored and not active then
+					status.Text = "still recovering, try again"
+					return
+				end
+				local same = active and active.button == b
+				if action.kind then
+					stop()
+					if same then
+						return
+					end
+				end
+				action.run(player, b)
+			end)
+		end
+		rows[player] = row
+	end
+
+	lp.CharacterAdded:Connect(function(c)
+		c:WaitForChild("Humanoid", 10)
+		focusSelf()
+	end)
+
+	Players.PlayerAdded:Connect(addRow)
+	Players.PlayerRemoving:Connect(function(player)
+		if active and active.target == player then
+			stop(player.DisplayName .. " left the game")
+		end
+		if rows[player] then
+			rows[player]:Destroy()
+			rows[player] = nil
+		end
+	end)
+	for _, player in ipairs(Players:GetPlayers()) do
+		addRow(player)
+	end
+
+	SodiumWareiOS.Destroying:Connect(function()
+		stop()
+	end)
+
+	icon.MouseButton1Click:Connect(function()
+		utils.toggleTab("players")
+	end)
+end
+
+buildPlayersTab()
+end
+
+---------- [] Tabs [] ----------
+
+HOME_ICON.MouseButton1Click:Connect(function()
+utils.toggleTab("home")
+end)
+
+EXECUTOR_ICON.MouseButton1Click:Connect(function()
+utils.toggleTab("executor")
+end)
+
+CLOUD_SCRIPTS_ICON.MouseButton1Click:Connect(function()
+utils.toggleTab("cloud")
+if loadCloudOnce then
+loadCloudOnce()
+end
+end)
+
+---------- [] Animations [] ----------
+
+-- tweens only run on an open, a tab switch or a tap, nothing here runs per frame
+do
+local function buildAnimations()
+	local function play(inst, seconds, goal, style, direction)
+		local tw = tweenService:Create(inst, TweenInfo.new(seconds, style or Enum.EasingStyle.Quint,
+			direction or Enum.EasingDirection.Out), goal)
+		tw:Play()
+		return tw
+	end
+
+	local function scaleOf(inst)
+		local s = inst:FindFirstChild("SW_Scale")
+		if not s then
+			s = Instance.new("UIScale")
+			s.Name = "SW_Scale"
+			s.Parent = inst
+		end
+		return s
+	end
+	utils.popIn = function(inst)
+		local s = scaleOf(inst)
+		s.Scale = 0.85
+		play(s, 0.3, {Scale = 1}, Enum.EasingStyle.Back)
+	end
+
+	local outline = Instance.new("UIStroke")
+	outline.Color = Color3.fromRGB(55, 55, 55)
+	outline.Thickness = 1
+	outline.Parent = Menu
+
+	-- open and close: the menu pops out of / shrinks into place while the S button fades
+	local menuScale = scaleOf(Menu)
+	local menuHome = Menu.Position
+	local current = 0
+	utils.setMenuOpen = function(open)
+		current += 1
+		local mine = current
+		local bubble = utils.MainToggle
+		if open then
+			Menu.Visible = true
+			menuScale.Scale = 0.9
+			play(menuScale, 0.45, {Scale = 1})
+			Menu.Position = menuHome + UDim2.new(0, 0, 0, 14)
+			play(Menu, 0.45, {Position = menuHome})
+			play(bubble, 0.2, {BackgroundTransparency = 1, ImageTransparency = 1}).Completed:Connect(function()
+				if mine == current then
+					bubble.Visible = false
+				end
+			end)
+		else
+			bubble.Visible = true
+			play(bubble, 0.25, {BackgroundTransparency = 0.5, ImageTransparency = 0})
+			utils.popIn(bubble)
+			play(menuScale, 0.22, {Scale = 0.9}, Enum.EasingStyle.Quad, Enum.EasingDirection.In).Completed:Connect(function()
+				if mine == current then
+					Menu.Visible = false
+				end
+			end)
+		end
+	end
+
+	-- tabs: the page slides in, the underline and icons glide
+	local switch = utils.toggleTab
+	local icons = {HOME_ICON, EXECUTOR_ICON, CLOUD_SCRIPTS_ICON, utils.playersIcon}
+	local pages = {HTabHolder, ETabHolder, CTabHolder, utils.playersPage}
+	utils.toggleTab = function(tab)
+		local barFrom = bar.Position
+		local iconFrom, wasVisible = {}, {}
+		for i, icon in ipairs(icons) do
+			iconFrom[i] = icon.Position
+		end
+		for i, page in ipairs(pages) do
+			wasVisible[i] = page.Visible
+		end
+		switch(tab)
+		local barTo = bar.Position
+		bar.Position = barFrom
+		play(bar, 0.3, {Position = barTo})
+		for i, icon in ipairs(icons) do
+			local to = icon.Position
+			icon.Position = iconFrom[i]
+			play(icon, 0.25, {Position = to}, Enum.EasingStyle.Back)
+		end
+		for i, page in ipairs(pages) do
+			if page.Visible and not wasVisible[i] then
+				page.Position = UDim2.new(0, 28, 0, 37)
+				play(page, 0.28, {Position = UDim2.new(0, 0, 0, 37)})
+			end
+		end
+	end
+	Menu.ClipsDescendants = true
+
+	-- every button, including ones created later, dips a little while pressed
+	local function press(button)
+		if not button:IsA("GuiButton") or button == CTCzone or button == utils.MainToggle then
+			return
+		end
+		local s = scaleOf(button)
+		button.InputBegan:Connect(function(input)
+			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+				play(s, 0.08, {Scale = 0.93})
+				input.Changed:Connect(function()
+					if input.UserInputState == Enum.UserInputState.End then
+						play(s, 0.25, {Scale = 1}, Enum.EasingStyle.Back)
+					end
+				end)
+			end
+		end)
+	end
+	for _, d in ipairs(SodiumWareiOS:GetDescendants()) do
+		press(d)
+	end
+	SodiumWareiOS.DescendantAdded:Connect(press)
+
+	menuScale.Scale = 0.8
+	play(menuScale, 0.45, {Scale = 1}, Enum.EasingStyle.Back)
+end
+
+buildAnimations()
+end
+
+---------- [] Design pass [] ----------
+
+-- one look for everything: three dark surface levels, soft outlines, rounded corners, one font family.
+-- Change STYLE to tune it. Layout and sizes are left alone.
+do
+local function applyDesign()
+	local STYLE = {
+		base = Color3.fromRGB(10, 10, 10),
+		surface = Color3.fromRGB(19, 19, 19),
+		raised = Color3.fromRGB(32, 32, 32),
+		outline = Color3.fromRGB(44, 44, 44),
+		radius = 10,
+		-- see-through amounts, 0 = solid, 1 = invisible
+		glassWindow = 0.22,
+		glassHeader = 0.55,
+		glassCard = 0.35,
+		glassControl = 0.2,
+		glassPopup = 0.04, -- settings panel covers the command list, so it stays almost solid
+		font = "rbxasset://fonts/families/BuilderSans.json",
+	}
+
+	local function surfaceOf(color)
+		local r, g, b = color.R * 255, color.G * 255, color.B * 255
+		if math.abs(r - g) > 2 or math.abs(g - b) > 2 or r > 45 then
+			return nil
+		end
+		return r <= 12 and STYLE.base or r <= 26 and STYLE.surface or STYLE.raised
+	end
+
+	local function restyle(inst)
+		if inst:IsA("TextLabel") or inst:IsA("TextButton") or inst:IsA("TextBox") then
+			local face = inst.FontFace
+			inst.FontFace = Font.new(STYLE.font, face.Weight, Enum.FontStyle.Normal)
+		end
+		if not inst:IsA("GuiObject") or inst.BackgroundTransparency > 0.5 or inst == utils.MainToggle then
+			return
+		end
+		local shade = surfaceOf(inst.BackgroundColor3)
+		if shade then
+			inst.BackgroundColor3 = shade
+		end
+		if inst == Menu then
+			inst.BackgroundTransparency = STYLE.glassWindow
+		elseif inst == Header then
+			inst.BackgroundTransparency = STYLE.glassHeader
+		elseif inst.Parent == Menu then
+			inst.BackgroundTransparency = 1 -- pages show the window behind them
+		elseif shade and inst.Name == "cmdSettings" then
+			inst.BackgroundTransparency = STYLE.glassPopup
+			-- glides up into place each time it opens
+			local rest = inst.Position
+			inst:GetPropertyChangedSignal("Visible"):Connect(function()
+				if inst.Visible then
+					inst.Position = rest + UDim2.new(0, 0, 0, 18)
+					tweenService:Create(inst, TweenInfo.new(0.3, Enum.EasingStyle.Quint), {Position = rest}):Play()
+				end
+			end)
+		elseif shade and inst ~= runBtn and inst ~= searchBtn then
+			local glass = shade == STYLE.raised and STYLE.glassControl or STYLE.glassCard
+			inst.BackgroundTransparency = math.max(inst.BackgroundTransparency, glass)
+		end
+		-- outlines and corners for cards and controls only
+		local size = inst.Size
+		local width, height = size.X.Offset, size.Y.Offset
+		if inst == Menu or inst == Header or inst.Parent == Menu then
+			return
+		end
+		local isCard = height >= 22 and (size.X.Scale > 0 or width >= 22 and width < 560)
+		if not isCard then
+			return
+		end
+		if not inst:FindFirstChildOfClass("UICorner") then
+			local corner = Instance.new("UICorner")
+			corner.CornerRadius = UDim.new(0, STYLE.radius)
+			corner.Parent = inst
+		end
+		if shade and not inst:FindFirstChildOfClass("UIStroke") then
+			local stroke = Instance.new("UIStroke")
+			stroke.Color = STYLE.outline
+			stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+			stroke.Parent = inst
+		end
+	end
+
+	for _, d in ipairs(SodiumWareiOS:GetDescendants()) do
+		restyle(d)
+	end
+	Menu.BackgroundColor3 = STYLE.base
+	-- a light edge that fades downward, like the rim of a glass pane
+	local rim = Menu:FindFirstChildOfClass("UIStroke")
+	if rim then
+		rim.Color = Color3.fromRGB(255, 255, 255)
+		rim.Transparency = 0.7
+		local fade = Instance.new("UIGradient")
+		fade.Rotation = 90
+		fade.Transparency = NumberSequence.new(0, 0.85)
+		fade.Parent = rim
+	end
+	SodiumWareiOS.DescendantAdded:Connect(function(d)
+		task.defer(restyle, d)
+	end)
+
+	-- a rounded highlight behind the selected tab replaces the thin underline
+	bar.Visible = false
+	local centers = {home = 546, executor = 513, cloud = 477, players = 437}
+	local pill = Instance.new("Frame")
+	pill.Name = "TabPill"
+	pill.ZIndex = 0
+	pill.BorderSizePixel = 0
+	pill.BackgroundColor3 = STYLE.raised
+	pill.Size = UDim2.new(0, 33, 0, 28)
+	pill.Position = UDim2.new(0, centers.home - 16, 0, 4)
+	pill.Parent = Header
+	local pillCorner = Instance.new("UICorner")
+	pillCorner.CornerRadius = UDim.new(0, STYLE.radius)
+	pillCorner.Parent = pill
+
+	local switch = utils.toggleTab
+	utils.toggleTab = function(tab)
+		switch(tab)
+		if centers[tab] then
+			tweenService:Create(pill, TweenInfo.new(0.3, Enum.EasingStyle.Quint),
+				{Position = UDim2.new(0, centers[tab] - 16, 0, 4)}):Play()
+		end
+	end
+end
+
+applyDesign()
+end
+
+local Script = cloudscriptBG:Clone() 
+ cloudscriptBG:Destroy()  
+ 
+function createfolders(path)
+	local pathtbl = string.split(path, "/")
+	for i, v in pairs(pathtbl) do
+		if i == 1 then
+			if not isfolder(v) then
+				makefolder(v)
+			end
+		else
+			local newpath = pathtbl[1]
+			for i2=2, i-1 do
+				newpath = newpath.. "/" ..pathtbl[i2]
+			end
+			newpath = newpath.. "/" ..v
+			if not isfolder(newpath) then
+				makefolder(newpath)
+			end
+		end
+	end
+end
+
+if not isfile("sw_cache/cloud/api_cache.json") and isfolder("sw_cache") then
+	delfolder("sw_cache")
+end
+
+createfolders("sw_cache/cloud/images")
+if not isfile("sw_cache/cloud/api_cache.json") then
+	writefile("sw_cache/cloud/api_cache.json", "{}")
+end
+
+getgenv().SCRCcache = httpService:JSONDecode(readfile("sw_cache/cloud/api_cache.json"))
+ 
+getgenv().SCRC_page = 1
+getgenv().SCRC_gquery = ""
+local getfakeasset = getfakeasset or getcustomasset
+
+function _if(a, b, c)
+	if a then return b else return c end
+end
+
+-- every card loads in its own thread: fixScript does one HTTP request per script, run one after another on
+-- the main thread that froze the client right after executing
+function fastmodeExec(func)
+	task.spawn(func)
+end 
+
+function tableConcat(t1,t2)
+	for i, v in pairs(t2) do
+		table.insert(t1, v)
+	end
+	return t1
+end 
+
+function fetchScripts(query, page)
+	page = page or 1
+	query = httpService:UrlEncode(query)
+	
+	local url = _if(query == "", "https://www.scriptblox.com/api/script/fetch?page="..tostring(page), "https://scriptblox.com/api/script/search?q="..query.."&max=100&mode=free&page=".. tostring(page))
+	local req = httpService:JSONDecode(game:HttpGetAsync(url)).result
+	
+	return req.scripts
+end 
+ 
+ function fixScript(scriptObj)  
+	if not scriptObj["script"] or not scriptObj["owner"] or not scriptObj["features"] then
+		local cacheObj = SCRCcache[scriptObj["_id"]]
+		if cacheObj then
+			scriptObj["script"] = _if(scriptObj["script"], scriptObj["script"], cacheObj.script)
+			scriptObj["features"] = _if(scriptObj["features"], scriptObj["features"], cacheObj.features)
+			scriptObj["owner"] = _if(scriptObj["owner"], scriptObj["owner"], cacheObj.owner)
+		else
+			local req = httpService:JSONDecode(game:HttpGetAsync("https://www.scriptblox.com/api/script/".. scriptObj.slug)).script
+			scriptObj["script"] = _if(scriptObj["script"], scriptObj["script"], req.script)
+			scriptObj["features"] = _if(scriptObj["features"], scriptObj["features"], req.features)
+			scriptObj["owner"] = _if(scriptObj["owner"], scriptObj["owner"], req.owner)
+			
+			SCRCcache[scriptObj["_id"]] = req
+		end
+	end
+	return scriptObj
+end  
+------
+--function loadImage(url, id)
+	
+--	local path = "sw_cache/cloud/images/"..id..".png"
+	
+	
+--	if isfile(path) then
+--		return getfakeasset(path)
+--	else
+--		local img = game:HttpGetAsync(url)
+--		writefile(path, img)
+		
+--		return getfakeasset(path)
+--	end
+--end
+---------- 
+function refreshScripts(scriptTbl)   
+    if #scriptTbl <= 0 then
+		print("not found")
+	else
+		print("found")
+	end 
+	 
+   getgenv().SCRC_gen = (getgenv().SCRC_gen or 0) + 1
+	getgenv().SCRC_count = 0
+   local NewUIGridLayoutCopy = UIGridLayout:Clone() 
+	scriptsfolder:ClearAllChildren() 
+	NewUIGridLayoutCopy.Parent = scriptsfolder
+	
+	addScripts(scriptTbl)
+end
+
+function addScripts(scriptTbl)
+	local gen = getgenv().SCRC_gen
+	local base = getgenv().SCRC_count or 0
+	getgenv().SCRC_count = base + #scriptTbl
+	local pending = #scriptTbl
+	pagefetchrunning = pending > 0
+
+	for i, v in pairs(scriptTbl) do
+		fastmodeExec(function()
+			local ok, err = pcall(function()
+				v = fixScript(v)
+				if gen ~= getgenv().SCRC_gen then
+					return -- a newer search replaced this list while the card was loading
+				end
+
+				local newScript = Script:Clone()
+				newScript.LayoutOrder = base + i
+				newScript.verifiedFrame.Visible = v.verified == true
+				newScript.darkshadow.cloudTitle.Text = v.title
+				newScript.darkshadow.cloudDesc.Text = "Author: " .. v.owner.username .. "\nGame: " .. v.game.name
+				newScript.Parent = scriptsfolder
+
+				newScript.darkshadow.cloudExecute.MouseButton1Click:Connect(function()
+					task.spawn(function()
+						loadstring(v.script)()
+					end)
+				end)
+
+				utils.hoverEffect(newScript.darkshadow.cloudExecute)
+			end)
+			if not ok then
+				warn("[SodiumWare] cloud card failed: " .. tostring(err))
+			end
+			pending -= 1
+			if pending <= 0 then
+				pagefetchrunning = false
+			end
+		end)
+	end
+end
+
+searcherBox.Focused:Connect(function()
+tweenService:Create(uistroke, TweenInfo.new(0.2, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {Color = utils.theme.accent, Thickness = 1}):Play()
+end)
+
+searcherBox.FocusLost:Connect(function()
+tweenService:Create(uistroke, TweenInfo.new(0.2, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), {Color = Color3.fromRGB(26, 26, 26), Thickness = 2}):Play() 
+end) 
+
+searchBtn.MouseButton1Click:Connect(function()
+SCRC_gquery = searcherBox.Text 
+SCRC_page = 1
+getgenv().SCRC_loaded = true
+local ok, res = pcall(fetchScripts, SCRC_gquery, 1)
+if ok then
+refreshScripts(res)
+else
+warn("[SodiumWare] cloud search failed: " .. tostring(res))
+end
+end)
+
+-- the cloud list is fetched the first time the Cloud tab is opened, not while the script starts
+function loadCloudOnce()
+if getgenv().SCRC_loaded then
+return
+end
+getgenv().SCRC_loaded = true
+task.spawn(function()
+local ok, res = pcall(fetchScripts, SCRC_gquery, 1)
+if ok then
+refreshScripts(res)
+else
+getgenv().SCRC_loaded = false
+warn("[SodiumWare] cloud list failed: " .. tostring(res))
+end
+end)
+end
+
+scriptsHolder:GetPropertyChangedSignal("CanvasPosition"):Connect(function()
+	if getgenv().SCRC_loaded and (scriptsHolder.CanvasPosition.Y + scriptsHolder.AbsoluteSize.Y) >= scriptsHolder.AbsoluteCanvasSize.Y -200 and not pagefetchrunning then
+		SCRC_page = SCRC_page + 1
+		pagefetchrunning = true
+		task.spawn(function()
+			local ok, res = pcall(fetchScripts, SCRC_gquery, SCRC_page)
+			if ok then
+				addScripts(res)
+			else
+				pagefetchrunning = false
+				warn("[SodiumWare] cloud page failed: " .. tostring(res))
+			end
+		end)
+	end
+end)
+
+function drag_enable(obj: instance)
+local USERINPUTSERVICE = game:GetService("UserInputService")
+local AIM = obj
+
+local dragging
+local dragInput
+local dragStart
+local startPos
+
+local function update(input)
+	local delta = input.Position - dragStart
+	AIM.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+end
+
+AIM.InputBegan:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+		dragging = true
+		dragStart = input.Position
+		startPos = AIM.Position
+
+		input.Changed:Connect(function()
+			if input.UserInputState == Enum.UserInputState.End then
+				dragging = false
+			end
+		end)
+	end
+end)
+
+AIM.InputChanged:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+		dragInput = input
+	end
+end)
+ 
+USERINPUTSERVICE.InputChanged:Connect(function(input)
+	if input == dragInput and dragging then
+		update(input)
+	end
+end)
+end
+
+drag_enable(utils.MainToggle)
